@@ -1,5 +1,5 @@
 // The Runway case study, at /work/runway: her own story of making Runway,
-// told from the spreadsheet to "finished". Each part is a heading and a few
+// told as her launch post tells it. Each part is a heading and a few
 // plain lines; the screens sit at the turn. At most one pen mark per part.
 import type { PenName } from "../lib/pens/pens.js";
 
@@ -23,7 +23,7 @@ export const runwayCaseStudy = {
       menu: "Spreadsheet",
       heading: "It started with a spreadsheet.",
       body: [
-        "In May 2026 I was planning two years abroad on savings, and I worked it out in a spreadsheet. It did the job, but I didn't want to open a spreadsheet every time I wondered. I wanted the answer on my phone in two seconds.",
+        "In May 2026 I was planning to study abroad for two years, living on savings. I worked out how long my money would last in a spreadsheet. It worked, but I didn't want to open a spreadsheet every time I wondered. I wanted the answer on my phone.",
       ],
     },
     {
@@ -31,7 +31,7 @@ export const runwayCaseStudy = {
       menu: "Version 1.0",
       heading: "I shipped it, and didn't use it.",
       body: [
-        "Version 1.0 asked you to log every spend. I shipped it for a hackathon, two weeks before the deadline. Then I noticed I wasn't using it myself, and neither were the friends who tried it.",
+        "Version 1.0 asked you to log every coffee and every bill. I shipped it for a hackathon, two weeks before the deadline. Then I noticed I wasn't using it, and neither were the friends who tried it.",
       ],
     },
     {
@@ -39,34 +39,26 @@ export const runwayCaseStudy = {
       menu: "The turn",
       heading: "I was too lazy to log every dollar.",
       body: [
-        "I didn't need every coffee. I needed two numbers I already knew: what's in my bank and what's on my card. Now you type them once a week, and it tells you how long your money lasts.",
+        "I didn't need every coffee. I needed two numbers I already know: what's in my bank and what's on my card. Now I type them once a week, and it tells me how many months my money lasts.",
       ],
       screens: true,
-      mark: { phrase: "two numbers I already knew", kind: "highlight" } as Mark,
+      mark: { phrase: "two numbers I already know", kind: "highlight" } as Mark,
     },
     {
       id: "rule",
       menu: "One rule",
       heading: "One rule: don't guess.",
       body: [
-        "The app shows what you typed and what it expected. It never claims a bill was paid. If it isn't sure, the runway comes out shorter, never longer.",
-      ],
-    },
-    {
-      id: "proof",
-      menu: "Testing",
-      heading: "Seven everyday weeks.",
-      body: [
-        "I ran the new model against seven everyday weeks. The runway was never longer than the truth, and no bill was counted twice. That became 1.3.0, with Home and Plan on one screen.",
+        "The app only works with what you tell it. It never assumes a bill was paid. When it isn't sure, it gives you fewer months, never more.",
       ],
     },
     {
       id: "learned",
       menu: "Lesson",
       heading: "What I learned.",
-      body: ["A feature that needs explaining is a feature to cut."],
+      body: ["Build the thing you'll use yourself. The first time, I didn't."],
       mark: {
-        phrase: "A feature that needs explaining is a feature to cut.",
+        phrase: "Build the thing you'll use yourself.",
         kind: "highlight",
       } as Mark,
     },
@@ -75,9 +67,9 @@ export const runwayCaseStudy = {
       menu: "Now",
       heading: "The first version I want to use.",
       body: [
-        "I wanted to show money as time, simple enough for anyone to keep up. Seven months after the spreadsheet, 1.3.0 is the first version I want to use every week. It does what I set out to build, so I'm calling it finished.",
+        "Seven months after the spreadsheet, I use it every week. It's finally in a place I'm happy with. Not done, but stable enough to build on.",
       ],
-      mark: { phrase: "finished", kind: "line" } as Mark,
+      mark: { phrase: "stable enough to build on", kind: "line" } as Mark,
     },
   ],
 
@@ -109,28 +101,6 @@ export const runwayCaseStudy = {
         after: {
           src: "assets/runway/now-spend.webp",
           alt: "1.3.0's check-up, Today's numbers: a bank account and a credit card, each showing last week's number, your money $23,165, and a Review button.",
-        },
-      },
-      {
-        label: "The month",
-        before: {
-          src: "assets/runway/v1-budget.webp",
-          alt: "Runway 1.0's Settings: a monthly budget built line by line, rent $1,450, living expenses $1,100, subscriptions $43 and debt $210, totalling $2,803.",
-        },
-        after: {
-          src: "assets/runway/now-month.webp",
-          alt: "1.3.0's setup, I spend $2,143 a month: rent $1,450, subscriptions $43 and food $150 a week, with more to add if you like.",
-        },
-      },
-      {
-        label: "Planning ahead",
-        before: {
-          src: "assets/runway/v1-plan.webp",
-          alt: "Runway 1.0's scenario planning: type a new monthly cost and run a simulation.",
-        },
-        after: {
-          src: "assets/runway/now-plan.webp",
-          alt: "1.3.0's Your plans: coming in, a freelance job of $900 from January 2027; going out, a trip to Japan of $1,800 in March 2027.",
         },
       },
     ],
