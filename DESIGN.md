@@ -79,8 +79,9 @@ so a rewrite keeps the fact.
   shipped for a hackathon and then left unused, the turn ("I was too lazy to
   log every dollar") with 1.0 and 1.3.0 side by side as whole screens, the one
   rule, the test, the one lesson, and the version she uses now, then the plain
-  facts of what is live. Each title says what happened, in her words. A side menu on wide screens links each
-  part and marks the one being read. At most one pen mark per part.
+  facts of what is live. Each title says what happened, in her words. A side
+  menu on wide screens links each part and marks the one being read. At most
+  one pen mark per part.
 - **Where I've worked** (`resumeData.ts`, built from `resume.md`, and
   `portfolio.config.ts`): each company with her role, the dates and where, the problem and the result in one paragraph, the stack, and
   the details on request. The full history is in the résumé. Each paragraph

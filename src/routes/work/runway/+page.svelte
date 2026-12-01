@@ -112,7 +112,9 @@
 
     <p class="quiet facts">
       {c.facts}
-      <a href={selectedWorkConfig.appStore}>Runway on the App Store ↗</a>
+      <a href={selectedWorkConfig.appStore}>
+        Runway on the App Store <span aria-hidden="true">↗</span>
+      </a>
     </p>
   </main>
 </div>

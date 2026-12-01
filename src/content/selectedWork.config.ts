@@ -11,7 +11,7 @@ export const selectedWorkConfig = {
     width: 1200,
     height: 674,
     label:
-      "Financial Runway on an iPhone: home reads 11 months. A check-up types this week's balance, $15,900, the review asks how $1,500 came in, and home grows to 13 months, until December 2027.",
+      "Financial Runway on an iPhone: home reads 11 months. A check-up types this week's balance, $15,900, the review shows $1,500 came in, and home grows to 13 months, until December 2027.",
   },
   name: "Financial Runway",
   lede: "An iPhone app that counts your money in time. Designed, built and shipped alone, live on the App Store since October 2026.",
