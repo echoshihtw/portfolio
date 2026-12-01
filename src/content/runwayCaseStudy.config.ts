@@ -28,8 +28,8 @@ export const runwayCaseStudy = {
     },
     {
       id: "first",
-      menu: "Budget app",
-      heading: "So I built a budget app.",
+      menu: "Version 1.0",
+      heading: "I shipped it, and didn't use it.",
       body: [
         "Version 1.0 asked you to log every spend. I shipped it for a hackathon, two weeks before the deadline. Then I noticed I wasn't using it myself. I was too lazy to log every dollar, and so were the friends who tried it.",
       ],
@@ -37,7 +37,7 @@ export const runwayCaseStudy = {
     {
       id: "turn",
       menu: "The turn",
-      heading: "I had to make it the app I would use.",
+      heading: "I was too lazy to log every dollar.",
       body: [
         "I didn't need every coffee. I needed two numbers I already knew: what's in my bank and what's on my card. Now you type them once a week, and it tells you how long your money lasts.",
       ],
@@ -55,7 +55,7 @@ export const runwayCaseStudy = {
     {
       id: "proof",
       menu: "Testing",
-      heading: "Testing it.",
+      heading: "Seven everyday weeks.",
       body: [
         "I ran the new model against seven everyday weeks. The runway was never longer than the truth, and no bill was counted twice. That became 1.3.0, with Home and Plan on one screen.",
       ],
@@ -73,7 +73,7 @@ export const runwayCaseStudy = {
     {
       id: "rest",
       menu: "Where it rests",
-      heading: "Where it rests.",
+      heading: "The first version I want to use.",
       body: [
         "I wanted to show money as time, simple enough for anyone to keep up. Seven months after the spreadsheet, 1.3.0 is the first version I want to use every week. It does what I set out to build, so I'm calling it finished.",
       ],
