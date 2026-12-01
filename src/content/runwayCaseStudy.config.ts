@@ -97,7 +97,7 @@ export const runwayCaseStudy = {
         },
         after: {
           src: "assets/runway/now-home.webp",
-          alt: "1.3.0's home: a blue circle reading 12 months, until November 2027, a Saved line, $100 gone out since 20 October, then Future with pay of $400 a month, and a Do a check-up button.",
+          alt: "1.3.0's home: a blue circle reading 8 months, until July 2027, with a freelance job and a trip to Japan, then History, Your money $22,815, Your plans, and a Do a check-up button.",
         },
       },
       {
@@ -108,7 +108,7 @@ export const runwayCaseStudy = {
         },
         after: {
           src: "assets/runway/now-spend.webp",
-          alt: "1.3.0's check-up, Today's numbers: the bank account typed as $14,300, was $14,400, and your money $14,300, with a Review button.",
+          alt: "1.3.0's check-up, Today's numbers: a bank account and a credit card, each showing last week's number, your money $23,165, and a Review button.",
         },
       },
       {
@@ -119,7 +119,7 @@ export const runwayCaseStudy = {
         },
         after: {
           src: "assets/runway/now-month.webp",
-          alt: "1.3.0's setup, step 2: I spend $1,150 a month, said once, with optional reminders for rent, bills, food and more.",
+          alt: "1.3.0's setup, I spend $2,143 a month: rent $1,450, subscriptions $43 and food $150 a week, with more to add if you like.",
         },
       },
       {
@@ -130,12 +130,12 @@ export const runwayCaseStudy = {
         },
         after: {
           src: "assets/runway/now-plan.webp",
-          alt: "1.3.0's Add to Future: a name, then the sentence I get $0 every month, and a note that it adds to the With line, never your number.",
+          alt: "1.3.0's Your plans: coming in, a freelance job of $900 from January 2027; going out, a trip to Japan of $1,800 in March 2027.",
         },
       },
     ],
   },
 
   facts:
-    "Version 1.0, the logging version, is on the App Store. Version 1.3.0 is on its way there. Built with Flutter, an encrypted on-device database, no account and no bank connection.",
+    "Version 1.3.0 is on the App Store. Built with Flutter, an encrypted on-device database, no account and no bank connection.",
 };

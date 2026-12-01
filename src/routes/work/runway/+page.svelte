@@ -3,6 +3,7 @@
   import Seo from "$lib/components/Seo.svelte";
   import { Marked } from "$lib/pens";
   import { runwayCaseStudy as c } from "../../../content/runwayCaseStudy.config";
+  import { selectedWorkConfig } from "../../../content/selectedWork.config";
   import { onMount } from "svelte";
 
   // The side menu: one link per part of the story, by its short name.
@@ -109,7 +110,10 @@
       </section>
     {/each}
 
-    <p class="quiet facts">{c.facts}</p>
+    <p class="quiet facts">
+      {c.facts}
+      <a href={selectedWorkConfig.appStore}>Runway on the App Store ↗</a>
+    </p>
   </main>
 </div>
 
@@ -178,6 +182,11 @@
     padding-top: var(--space-5);
     border-top: 1px solid var(--border);
     font-size: var(--text-base);
+  }
+
+  /* A link inside text is underlined, so it doesn't rely on colour. */
+  .facts a {
+    text-decoration: underline;
   }
 
   /* Each job as a pair, 1.0 beside 1.3.0, so the change reads at a glance. */

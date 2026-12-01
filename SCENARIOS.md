@@ -27,7 +27,7 @@ Each is one situation and what a good site does. Graded against DESIGN.md.
 ## CTO deep read
 
 15. A CTO wants to see how Runway was made. Expected: a "Read the case study" link in Runway's section, opening her own story at /work/runway.
-16. A CTO checks that the case study is honest. Expected: it says plainly that 1.0, the logging version, is on the App Store and 1.3.0 is on its way there.
+16. A CTO checks that the case study is honest. Expected: it says plainly that 1.3.0 is on the App Store, with a link to it.
 17. A CTO asks how privacy is enforced. Expected: the database is checked as encrypted at every open, and CI checks the privacy page against what the app sends.
 18. A CTO wants the engineering decisions behind Clio. Expected: "Read the decisions" shows the decisions without leaving the page.
 19. A CTO opens Clio's decisions, then Echology's. Expected: only one card is turned over at a time.
