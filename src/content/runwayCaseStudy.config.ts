@@ -23,7 +23,7 @@ export const runwayCaseStudy = {
       menu: "Spreadsheet",
       heading: "It started with a spreadsheet.",
       body: [
-        "I was planning two years abroad on savings, and I worked it out in a spreadsheet. It did the job, but I didn't want to open a spreadsheet every time I wondered. I wanted the answer on my phone in two seconds.",
+        "In May 2026 I was planning two years abroad on savings, and I worked it out in a spreadsheet. It did the job, but I didn't want to open a spreadsheet every time I wondered. I wanted the answer on my phone in two seconds.",
       ],
     },
     {
@@ -31,7 +31,7 @@ export const runwayCaseStudy = {
       menu: "Budget app",
       heading: "So I built a budget app.",
       body: [
-        "Version 1.0 asked you to log every spend. Friends who tried it stopped within weeks, and so did I. Logging every expense isn't practical.",
+        "Version 1.0 asked you to log every spend. I shipped it for a hackathon, two weeks before the deadline. Then I noticed I wasn't using it myself. I was too lazy to log every dollar, and so were the friends who tried it.",
       ],
     },
     {
@@ -39,10 +39,10 @@ export const runwayCaseStudy = {
       menu: "The turn",
       heading: "I had to make it the app I would use.",
       body: [
-        "I didn't need every coffee. I needed one number I already knew: what's in my accounts. Now you type that once a week, and it tells you how long your money lasts.",
+        "I didn't need every coffee. I needed two numbers I already knew: what's in my bank and what's on my card. Now you type them once a week, and it tells you how long your money lasts.",
       ],
       screens: true,
-      mark: { phrase: "one number I already knew", kind: "highlight" } as Mark,
+      mark: { phrase: "two numbers I already knew", kind: "highlight" } as Mark,
     },
     {
       id: "rule",
@@ -75,7 +75,7 @@ export const runwayCaseStudy = {
       menu: "Where it rests",
       heading: "Where it rests.",
       body: [
-        "I wanted to show money as time, simple enough for anyone to keep up. 1.3.0 does that. It does what I set out to build, so I'm calling it finished.",
+        "I wanted to show money as time, simple enough for anyone to keep up. Seven months after the spreadsheet, 1.3.0 is the first version I want to use every week. It does what I set out to build, so I'm calling it finished.",
       ],
       mark: { phrase: "finished", kind: "line" } as Mark,
     },
