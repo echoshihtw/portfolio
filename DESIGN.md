@@ -74,11 +74,13 @@ so a rewrite keeps the fact.
   link to the case study. The section shows the product; the case study tells
   how it was made.
 - **Runway case study** (`runwayCaseStudy.config.ts`, at `/work/runway`): her
-  own story of making Runway, told plainly from the spreadsheet to "finished":
-  why she started, the budget app (1.0) she and her friends stopped using, the
-  turn ("I had to make it the app I would use") with 1.0 and 1.3.0 side by side
-  as whole screens, the one rule, the test, the one lesson, and where it rests,
-  then the plain facts of what is live. A side menu on wide screens links each
+  own story of making Runway, told as her LinkedIn launch post tells it, from
+  the spreadsheet to the first version she wants to use: why she started, 1.0
+  shipped for a hackathon and then left unused, the turn ("I was too lazy to
+  log every dollar") with two pairs of 1.0 and 1.3.0 screens side by side,
+  Home and Input, the one rule, the one lesson, and the version she uses now,
+  stable enough to build on, then the plain facts of what is live. Each title
+  says what happened, in her words. A side menu on wide screens links each
   part and marks the one being read. At most one pen mark per part.
 - **Where I've worked** (`resumeData.ts`, built from `resume.md`, and
   `portfolio.config.ts`): each company with her role, the dates and where, the problem and the result in one paragraph, the stack, and
