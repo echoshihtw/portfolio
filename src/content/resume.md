@@ -85,23 +85,11 @@ The page was full, so the line was paid for: the opening lost "in front" and
 already carries it, two bullets were recast, and Mobile & Desktop became
 site-only.
 
-"I was the user first." Three drafts to get to six words.
-
-"What I do is notice the pattern under a mess and remove it" named a cognitive
-habit every engineer claims and none evidences, and it answered the question
-the sentence before it opens, leaving an interviewer nothing to ask. "I build
-for the person at the other end" was true and stated the consequence, which the
-page already demonstrates three times without help: a release a non-engineer
-runs, a year of records the owner typed by hand, a product scoped to the two
-minutes before a client sits down.
-
-This one gives the reason instead of the conclusion. Echo came to engineering
-from years of using software that could have been better, so her judgement
-about it is earned rather than asserted, and "hire their own users" is the
-signal the companies she is aiming at respond to.
-
-It also leaves the loop open, which is the summary's whole job: a reader has to
-ask "the user of what", and that is a question she wants asked.
+Line 3 says where she started, in her words (2026-12-10): "I got into
+software after struggling with outdated school systems as a teaching
+assistant." The older "I was the user first, and I still am." left a stranger
+asking "the user of what". "Outdated" is her word, from the 2026-10-19
+interview.
 
 What it deliberately does not say: intuitive, natural, self-explanatory. Those
 are Echo's actual values, stated on 2026-09-19, and they are also the three
@@ -113,10 +101,7 @@ Echo's own phrase is the hook. A recruiter and HR read wanted role, years and
 the two stack words every ad filters on, so those stay in the same sentence;
 the headline above still lists the rest. "Intuitive, straightforward" was cut
 because it repeats the hook. Lines 2 and 3 drop "I" to match the site's
-caption voice. Line 3 is "I was the user first, and I still am." in Echo's
-words: customer relations was only one of the jobs where she used software
-that could be better (teaching and research assistant too), and she still is
-a user. Line 2 was
+caption voice. Line 2 was
 shortened so each line ends on its own line in the PDF.
 -->
 
@@ -158,15 +143,9 @@ why the bullet says designed; the modular-monolith and RabbitMQ direction below
 it was the team lead's, and that split of credit is recorded in
 portfolio.config.ts as well.
 
-The modular monolith is inside the template bullet, not beside it. It had its
-own bullet claiming "seven modules" as though that were a result, which it is
-not: the payoff of organising by business domain is that nobody has to work out
-where code goes, and that is precisely what the template bullet measures as a
-week becoming two days. Two bullets counting one improvement is a discount a
-careful reader applies to both. Merged, the structure and the tooling sit in
-the order they happened, and the number they earned sits at the front. Not
-every bullet needs an XYZ; a fake Y is worse than none, and a duplicated one is
-worse still.
+The modular monolith sits in the bullet about making the backend simple
+enough for a non-engineer. Its effect has no exact figure, so the bullet says
+"much faster" (Echo, 2026-12-10). A fake number is worse than none.
 
 The departure is not explained here, and that is deliberate. Echo supplied the
 true story on 2026-09-16: a permanent contract that both sides re-scoped to a
@@ -181,7 +160,7 @@ agreed date says a planned delivery landed on plan. The re-scoping is a verbal
 answer for the screen, not CV copy.
 
 Every number here came from Echo or from the repo, none from me. A day to five
-minutes and a week to two days are hers. Seven modules, seven roles and 26
+minutes is hers. Seven modules, seven roles and 26
 capability flags were counted in src/modules/ and role_permission_map.py in
 RefactoredLockerbieBackend, not estimated. Counts only, no module or role
 names: the employer can be named, the product it sells cannot.
@@ -198,8 +177,7 @@ first pass and taken out again the same day, because the portfolio card already
 states the same outcome in almost the same words, and the card shows it to
 every reader while this bullet is behind an expander. The card keeps it, whole:
 pairing on the conventions before feature work, and independent two months
-later. This bullet does not need it either way, since a week becoming two days
-is the sharper evidence that the template worked. -->
+later. This bullet does not need it either way. -->
 
 <!-- The company line names the employer and stops. It used to read
 "Lockerbie Technology (Musaeum Ltd, UK group)", which asked the reader to hold
@@ -218,7 +196,7 @@ Full-Stack Engineer, Internal Platform · _Taipei, Taiwan · Dec 2024 – Jul 20
 - **Wrote the whole Next.js / TypeScript frontend** of an internal platform for the UK construction sector, one of two engineers. Wrote the spec and kept to it; phase one shipped on the agreed date in July 2026.
 - **Made the backend simple enough for a non-engineer to work in.** It was one `main.py` with nothing to reuse. With its author, split it into a modular monolith in two weeks: seven modules, shared functions and database queries, a template for new modules. After that, a colleague's small fixes and debugging went much faster.
 - **A deploy went from a full day to five minutes, run by someone who is not an engineer.** Before, a non-engineer cloned the repo onto an Ubuntu server over SSH and fixed missing packages by hand. Now CI builds the image once to GHCR on merge to main. On the server, `make run` pulls it from GHCR, with one `.env` and compose file. Same for frontend and backend, staging and production.
-- **Permission changes stopped being a redesign.** The rules were scattered, so every change meant rethinking the whole flow. Now one map links seven roles to 26 permission flags. A new role is one entry. Services check the flag, not the role. Login goes through a BFF, so credentials never reach the browser.
+- **Permission changes stopped being a redesign.** The rules were scattered, so every change meant rethinking the whole flow. Designed one map that links seven roles to 26 permission flags. A new role is one entry. Services check the flag, not the role. Login goes through a BFF, so credentials never reach the browser.
 - After the refactor, every user's first login failed. My mistake: the staging RabbitMQ was still running in Docker, and I forgot to switch over. Added a startup check so a service stops if it's connected to the wrong one.
 
 ## SPIN.FASHION by Lablaco
