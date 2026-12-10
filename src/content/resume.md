@@ -124,7 +124,7 @@ Product engineer with four years in React and TypeScript, building software peop
 
 I build the frontend, and the setup that ships it: a module template for the team, a five-minute release a non-engineer runs.
 
-I got into software after struggling with bad school systems as a teaching assistant.
+I got into software after struggling with outdated school systems as a teaching assistant.
 
 # Experience
 
