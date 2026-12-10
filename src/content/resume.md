@@ -1,8 +1,6 @@
 ```{=latex}
 {\fontsize{18}{21}\selectfont\bfseries\color{ink}Chun-Yu (Echo) Shih}\\[2pt]
-% Headline = professional identity, not job level. Level is settled by the role
-% and the interview, so a self-assigned "Senior" only invites an argument before
-% anyone has read the experience. Swap per application:
+% Headline: the role, not a level. Swap per application:
 %   General / international          -> Product Engineer   (default)
 %   Posting says "frontend"          -> Frontend Engineer
 %   Senior vacancy                   -> Senior Product Engineer
@@ -10,25 +8,11 @@
 %   Design-engineer vacancy          -> Design Engineer
 %   Platform / infra vacancy         -> Software Engineer, Platform & Delivery
 %   Freelance / contract             -> Independent Product Engineer
-%
 % Swap it for one build without editing this file:
 %   RESUME_HEADLINE='Frontend Engineer' npm run build-resume
-% Only the role changes; the stack after it is untouched. Added 2026-09-19,
-% after a Frontend Engineer application went out under the general default:
-% a swap that needs a file edit never happens.
 {\large Product Engineer · React · TypeScript · Next.js · Postgres · Docker}\\[3pt]
-% Two deliberate lines: availability first, then contacts. As one line it wrapped
-% and left the portfolio URL stranded on its own.
-%
-% "Open to full-time or contract", not "Available now", from 2026-09-16. The old
-% line was the only time-sensitive claim in a permanent public document: true in
-% September, and by March the same two words read as something else, on a PDF
-% with no date on it to explain the difference. It also disclosed employment
-% status, which tells a recruiter there is no competing income before any
-% conversation about money. This says what is wanted rather than what is the
-% case, never goes stale, and matches the site, which already offers Employment
-% and Contract or partnership as two paths. A start date is a question for the
-% first email, where "immediately" is a good answer to give in person.
+% Two lines, so the portfolio URL never wraps alone. The availability line says
+% what she wants, not whether she is employed, so it never goes out of date.
 {\small\color{muted}Taipei, Taiwan (UTC+8) · Remote · APAC hours, Europe mornings or async · Open to full-time or contract}\\[1pt]
 {\small\color{muted}\href{mailto:echoshihtw@gmail.com}{echoshihtw@gmail.com} · \href{https://www.linkedin.com/in/echoshihtw}{linkedin.com/in/echoshihtw} · \href{https://github.com/echoshihtw}{github.com/echoshihtw} · \href{https://echoshih.com}{echoshih.com}}
 \vspace{2pt}
@@ -36,74 +20,10 @@
 
 # Summary
 
-<!-- Written to steer the interview, not to describe the work. Echo's brief,
-2026-09-16: an intro that frames and directs the interviewer to the questions
-she wants asked. So every clause after the first line is an open loop, a
-specific claim she has a rehearsed answer for, and the nouns that invite no
-question at all are gone: "sole author of production interfaces", "auth
-boundaries, permission models, event-driven modules over RabbitMQ, and the
-release path". None of those facts are lost. They moved to the Lockerbie
-bullets, out of the ten seconds that decide what gets asked first.
-
-The opening line is the only one that is not bait, and it is deliberate: the
-keyword filter and the six-second skim both need a role and a stack, and one
-line is cheap insurance that costs the hooks nothing.
-
-The second line names the work and lets the bullets prove it. A draft on
-2026-09-16 put the two figures here instead, opening "a deployment went from a
-full day to five minutes" and "a backend task went from a week to two days".
-Rendered, that was the mistake: those are the bold openings of bullets two and
-three, about ten lines further down the same page, so the reader met each claim
-twice within a few centimetres and the summary read as padding. Checking the
-copy in the files hid it, because they are different files. Check the PDF.
-
-The figures stay in the bullets, where the before-and-after sits around them,
-and the summary keeps only "five minutes", the most arresting of them, attached
-to the fact a reader cannot argue with: the person running it is not an
-engineer. The three clauses are still hooks, so an interviewer still asks about
-the template, the release and the access model. They just no longer announce
-sentences the reader is about to meet in bold.
-
-The register is the document's, not a letter's. "On the platform I shipped this
-year" was the only first person on the page, and every bullet uses the implied
-subject: Owned, Set up, Designed, Diagnosed. It also went stale by January and
-spent four words clearing its throat before the first fact. The diagnosis line
-that followed it, "nobody could tell where code went, or what was actually on
-the machine", went with it: conversational, and it sat in the most formal place
-on the page, directly above Experience. It also promised one cause and then
-gave two.
-
-That register held until 2026-09-19, when a third paragraph arrived in the
-first person: "I came to engineering from customer relations. I build for the
-person at the other end." It is the only sentence on the page nobody else could
-write, and it is why someone forwards a CV rather than filing it. The voice is
-now split by position rather than mixed: first person in the summary, implied
-subject in the bullets, where a recruiter is scanning for scope.
-
-The page was full, so the line was paid for: the opening lost "in front" and
-"behind" and fits one line, the access-model clause moved to the bullet that
-already carries it, two bullets were recast, and Mobile & Desktop became
-site-only.
-
-Line 3 says where she started, in her words (2026-12-10): "I got into
-software after struggling with outdated school systems as a teaching
-assistant." The older "I was the user first, and I still am." left a stranger
-asking "the user of what". "Outdated" is her word, from the 2026-10-19
-interview.
-
-What it deliberately does not say: intuitive, natural, self-explanatory. Those
-are Echo's actual values, stated on 2026-09-19, and they are also the three
-adjectives every UX-adjacent CV uses and none can check. The belief is better
-served by the evidence above than by naming it.
-2026-11-23: line 1 changed from a stack list to "Product engineer with four
-years in React and TypeScript, building software people don't have to learn."
-Echo's own phrase is the hook. A recruiter and HR read wanted role, years and
-the two stack words every ad filters on, so those stay in the same sentence;
-the headline above still lists the rest. "Intuitive, straightforward" was cut
-because it repeats the hook. Lines 2 and 3 drop "I" to match the site's
-caption voice. Line 2 was
-shortened so each line ends on its own line in the PDF.
--->
+<!-- Line 1 is for keyword filters: role, years and the two stack words ads
+ask for. Line 2 names the work; its figures stay in the bullets, so nothing is
+said twice on the page. Line 3 is in Echo's words (2026-12-10). Check the PDF
+after any change: each line must end on its own line. -->
 
 Product engineer with four years in React and TypeScript, building software people don't have to learn.
 
@@ -113,76 +33,15 @@ I got into software after struggling with outdated school systems as a teaching 
 
 # Experience
 
-<!-- Restructured 2026-09-16 on Echo's brief: the delivery-infrastructure work
-leads, because that is the direction she is heading, and it is the half of the
-job that nothing else on the CV evidences. The BFF and RBAC bullets, the two
-most senior-sounding lines here, move below them.
+<!-- Order: scope, then the backend and delivery work, then the access design,
+then the bug she owns. Why the role ended is an interview answer, not CV copy. Numbers come from Echo or were counted in the repo. Give counts
+only: the employer may be named, its product may not. Notes for a section go
+above its ## heading, because the build reads the two lines under the heading
+as the role and the dates. The backend speed-up has no exact figure, so it
+stays "much faster" (Echo, 2026-12-10). -->
 
-Bullet order is the argument. Scope first so the numbers have something to be
-about, then the two bullets the summary's hooks cash out into, then the
-architecture, then the bug. A reader who stops after three bullets has the
-whole case.
-
-Five bullets. The permission map and the BFF share one bullet: the map is
-the change, with the before-state Echo supplied on 2026-09-16 (the rules were
-scattered, so every change meant rethinking the whole flow), and the BFF is
-one sentence on where login runs.
-
-The four principles behind the map are Echo's own brief, in her words: easy to
-maintain, easy to read, simple, scalable. None of them is on the page, because
-they are the four adjectives on every engineer's CV. Each one is there as
-something checkable instead: one entry to add a role, read against the others,
-the rule in one place with services reading a flag, and a super-admin derived
-from the rest so the map grows without rotting. The design was hers, which is
-why the bullet says designed; the modular-monolith and RabbitMQ direction below
-it was the team lead's, and that split of credit is recorded in
-portfolio.config.ts as well.
-
-The modular monolith sits in the bullet about making the backend simple
-enough for a non-engineer. Its effect has no exact figure, so the bullet says
-"much faster" (Echo, 2026-12-10). A fake number is worse than none.
-
-The departure is not explained here, and that is deliberate. Echo supplied the
-true story on 2026-09-16: a permanent contract that both sides re-scoped to a
-July 2026 phase-one delivery. It was drafted into bullet one as "started on a
-permanent contract; once the delivery timeline was agreed the engagement was
-scoped to a July 2026 phase one", and cut the same day at Echo's prompting. It
-spent the most valuable bullet on a contract term rather than on work, and
-pre-answering "why did you leave" raises the question for a reader who was not
-yet asking it. The reassurance is already there without the defence: the date
-range shows the role ended, and holding scope until phase one shipped on the
-agreed date says a planned delivery landed on plan. The re-scoping is a verbal
-answer for the screen, not CV copy.
-
-Every number here came from Echo or from the repo, none from me. A day to five
-minutes is hers. Seven modules, seven roles and 26
-capability flags were counted in src/modules/ and role_permission_map.py in
-RefactoredLockerbieBackend, not estimated. Counts only, no module or role
-names: the employer can be named, the product it sells cannot.
-
-This block sits above the ## heading, not inside it: parseExperience in
-scripts/buildResume.ts takes the second non-blank line of a section as the role
-and the next as the date, so a comment or a second metadata line inside the
-section lands in those fields and ships to the site. That is also why the
-re-scoping fact is in bullet one rather than on a line of its own under the
-role, which was the first draft.
-
-The mentoring line is not here. It was folded into the template bullet on the
-first pass and taken out again the same day, because the portfolio card already
-states the same outcome in almost the same words, and the card shows it to
-every reader while this bullet is behind an expander. The card keeps it, whole:
-pairing on the conventions before feature work, and independent two months
-later. This bullet does not need it either way. -->
-
-<!-- The company line names the employer and stops. It used to read
-"Lockerbie Technology (Musaeum Ltd, UK group)", which asked the reader to hold
-two company names before the first bullet and helped them verify nothing: the
-Companies House record for MUSAEUM LIMITED (11412164, England) does not mention
-Echo, and the employing entity, 台灣洛克比科技有限公司 (UBN 93722827, Taipei,
-established January 2024), is registered in Chinese with no English name. The
-UK signal a reader wants is in bullet one, where it is about the work: an
-early-stage platform for the UK construction sector. The legal names belong on
-background-check forms, not here. -->
+<!-- The company line names the employer only. Legal entity names belong on
+background-check forms. -->
 
 ## Lockerbie Technology
 
@@ -209,14 +68,9 @@ Software Engineer · _Taipei, Taiwan · Aug 2022 – May 2024_
 
 ## Independent / Freelance Engineering
 
-<!-- "Side projects and short contracts" from 2026-09-16, in Echo's framing.
-The bare span read as a full-time role competing with the three above it and
-overlapping two of them, which a screener reads as carelessness or undisclosed
-moonlighting. Neither is true. "Alongside full-time roles" was drafted and cut
-for being imprecise in the other direction: the Bitcoin work (July to August
-2023) was concurrent with Find Recruiter, but the BigCommerce work (June to
-August 2024) fell after it ended and before SPIN began. The label sets the
-expectation and the per-item months carry the detail. -->
+<!-- "Side projects and short contracts", so the span does not read as a
+fourth full-time job overlapping the others. The months on each item carry the
+detail. -->
 
 Software Engineer · _Remote · 2020 – 2024 · side projects and short contracts_
 
@@ -233,50 +87,10 @@ Software Engineer · _Remote · 2020 – 2024 · side projects and short contrac
 
 # Education
 
-<!-- The bootcamp is here to explain the pivot, not to sell anything. A reader
-who sees a 2018 Italian degree and a 2022 engineering job has to invent the
-bridge; one line removes the question. With four years of production work
-behind it nobody is hiring for the bootcamp, which is why it gets one compact
-line and no more.
-
-It does not close the 2018 to 2020 gap, which was the reason it came up on
-2026-09-18. Oct 2021 to Mar 2022 sits between the freelance work starting in
-2020 and Find Recruiter in Aug 2022.
-
-Those two years are accounted for and deliberately not printed. Echo was
-working in restaurants, in customer relations. Decided on 2026-09-18: nothing
-on the CV, the full story everywhere else.
-
-The entry would cost two to three lines, because every Experience entry
-renders a company line and a role line before any bullet, and this page has no
-slack; it would be paid for out of Lockerbie or Clio. The risk it defends
-against is small: the gap predates the engineering career entirely, the dates
-run continuously from 2020, and a screener reading top-down has formed a view
-long before reaching 2018. A CV that explains a gap invites more scrutiny than
-one that lets the dates speak.
-
-"Customer relations" without the restaurants was considered and rejected the
-same day. It is the kind of unfalsifiable phrase this document removes
-elsewhere, it contradicts the About page, which says restaurants in Echo's own
-words, and it sands off the only part anyone would remember. Either the whole
-fact or none of it; on the CV, none.
-
-Where it does belong: the About page, which tells it with a point, and the
-interview, where "customer relations is observing people, and I do the same
-thing against systems now" is a strong answer to a question worth being asked.
-
-Paying for the line: "on Next.js App Router" came out of the BFF bullet. The
-substance is carried by the boundary, the server-managed auth and the
-centralised CSRF; the site's tech line still names the router, and Skills
-still names Next.js. Per Echo's rule the line was found by rephrasing first,
-and only this one phrase was given up. -->
-
-<!-- Two lines, deliberately. Merging the degree and the languages onto one
-line was tried on 2026-09-16 for the one-page pass and reverted: combined they
-run about 137 characters against a measure of roughly 95, so the paragraph
-wrapped to two lines anyway and left a bolded "Languages" stranded mid-line.
-Same height, worse reading. Shortening it enough to fit would mean dropping
-"working language, all roles", which is the part a hiring reader needs. -->
+<!-- The bootcamp explains the move from an Italian degree to engineering.
+The 2018 to 2020 restaurant years stay off the CV (decided 2026-09-18); the
+About page and the interview tell that story. The degree and the languages
+stay on separate lines: joined, they wrap and strand "Languages". -->
 
 CS50's Introduction to Cybersecurity, HarvardX · in progress, 2026  
 Front End Development Bootcamp, Institution for Information Industry, Taoyuan · Oct 2021 – Mar 2022  
