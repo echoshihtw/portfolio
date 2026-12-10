@@ -14,11 +14,11 @@ export const experience: ExperienceItem[] = [
     "role": "Full-Stack Engineer, Internal Platform",
     "date": "Taipei, Taiwan · Dec 2024 – Jul 2026",
     "highlights": [
-      "**Wrote the whole Next.js / TypeScript frontend** on an early-stage internal platform for the **UK construction sector** (ISO 19650), one of two engineers. Wrote the spec and held scope to it; phase one shipped on its agreed July 2026 date.",
-      "**A backend task went from a week to two days.** The backend ran from one `main.py`. While its author was on leave, built a modular structure and a migration plan; together we moved it to an **event-driven modular monolith** in two weeks: seven modules over RabbitMQ, a module template, a CI gate and a shared Postman collection.",
-      "**A deployment went from a full day to five minutes, run by someone who is not an engineer.** It meant a non-technical stakeholder cloning the repo onto Ubuntu over SSH, fixing missing packages by hand. Replaced with a **build-once, promote-once release pipeline**: one `.env` and compose file, then `make run` pulls the image GHCR built and tagged on merge to main. Frontend and backend, staging and production.",
-      "**Permission changes stopped being a redesign.** Scattered rules meant re-reasoning the whole flow. Designed one **role-to-capability map**: seven organisation-level and project-scoped roles into 26 capability flags. A new role is one entry read against the others, and super-admin derives from them, so it cannot drift. Services read a flag, never the rule. Behind a **BFF security boundary**: server-managed auth, centralised CSRF, no backend credentials in the browser.",
-      "After the refactor, every first login failed: a stale RabbitMQ consumer took the lookups. Fixed with a startup DB check."
+      "**Wrote the whole Next.js / TypeScript frontend** of an internal platform for the UK construction sector, one of two engineers. Wrote the spec and kept to it; phase one shipped on the agreed date in July 2026.",
+      "**Made the backend simple enough for a non-engineer to work in.** It was one `main.py` with nothing to reuse. With its author, split it into a modular monolith in two weeks: seven modules, shared functions and database queries, a template for new modules. After that, a colleague's small fixes and debugging went much faster.",
+      "**A deploy went from a full day to five minutes, run by someone who is not an engineer.** Before, a non-engineer cloned the repo onto an Ubuntu server over SSH and fixed missing packages by hand. Now CI builds the image once to GHCR on merge to main. On the server, `make run` pulls it from GHCR, with one `.env` and compose file. Same for frontend and backend, staging and production.",
+      "**Permission changes stopped being a redesign.** The rules were scattered, so every change meant rethinking the whole flow. Designed one map that links seven roles to 26 permission flags. A new role is one entry. Services check the flag, not the role. Login goes through a BFF, so credentials never reach the browser.",
+      "After the refactor, every user's first login failed. My mistake: the staging RabbitMQ was still running in Docker, and I forgot to switch over. Added a startup check so a service stops if it's connected to the wrong one."
     ]
   },
   {
@@ -26,7 +26,7 @@ export const experience: ExperienceItem[] = [
     "role": "Full Stack Engineer & Founding Partner",
     "date": "Singapore · Remote · Aug 2024 – Oct 2024",
     "highlights": [
-      "Founding partner on the in-store Electron app; co-ran the scrum with the CTO. Cleared **macOS code-signing, notarisation and auto-update**, then automated and documented releases. Main developer on its **blockchain payment checkout**."
+      "Founding partner on the in-store Electron app; ran the team's planning with the CTO. Got **macOS code-signing, notarisation and auto-update** working, then automated and documented releases. Main developer on its **blockchain payment checkout**."
     ]
   },
   {
@@ -34,8 +34,8 @@ export const experience: ExperienceItem[] = [
     "role": "Software Engineer",
     "date": "Taipei, Taiwan · Aug 2022 – May 2024",
     "highlights": [
-      "Led the frontend of a **B2B and B2C recruitment and ATS platform** in React and Redux-Saga, two engineers under the CTO. Led its move to TypeScript in steps: within a year almost all new code was TypeScript.",
-      "Wrote the **Server-Sent Events** channel the frontend consumed AI-generated drafts through."
+      "Led the frontend of a **hiring platform for companies and job seekers** in React and Redux-Saga, two engineers under the CTO. Led its move to TypeScript in steps: within a year almost all new code was TypeScript.",
+      "Built the **Server-Sent Events** stream that brought AI-generated drafts into the frontend."
     ]
   },
   {
@@ -43,7 +43,7 @@ export const experience: ExperienceItem[] = [
     "role": "Software Engineer",
     "date": "Remote · 2020 – 2024 · side projects and short contracts",
     "highlights": [
-      "Built the Next.js frontend for a **Bitcoin coin-selection research tool** with a BDK core maintainer, July to August 2023.",
+      "Built the Next.js frontend for a **Bitcoin coin-selection research tool** with a Bitcoin developer, July to August 2023.",
       "Bug fixing and UX on a **BigCommerce** storefront for Bdigital, June to August 2024, in vanilla JavaScript, HTML and CSS."
     ]
   }

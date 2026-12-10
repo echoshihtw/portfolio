@@ -124,14 +124,14 @@ export const experiencePortfolio: Record<
 > = {
   "Lockerbie Technology": {
     story:
-      "One of two engineers on an early-stage internal platform for the UK construction sector. I brought the other to shipping independently in two months. While the backend's author was on leave, I built a modular structure and a migration plan; we finished it together in two weeks, and a backend task went from a week to two days. I set up CI/CD for frontend and backend, and deployment went from a full day to five minutes, run by someone who is not an engineer. A BFF between frontend and backend keeps every credential out of the browser.",
+      "One of two engineers on an early-stage internal platform for the UK construction sector. I brought the other to shipping independently in two months. While the backend's author was on leave, I built a modular structure and a migration plan; we finished it together in two weeks, and small fixes and debugging went much faster. I set up CI/CD for frontend and backend, and deployment went from a full day to five minutes, run by someone who is not an engineer. A BFF between frontend and backend keeps every credential out of the browser.",
     mark: { phrase: "five minutes", kind: "circle" },
     techLine:
       "Next.js App Router · TanStack Query · FastAPI · ArangoDB · RabbitMQ · Docker · GHCR",
   },
   "SPIN.FASHION by Lablaco": {
     story:
-      "Founding partner on the in-store desktop app, remote across time zones. The macOS build couldn't ship; I fixed code-signing, notarisation and auto-update, then automated and documented the release so anyone on the team could ship. I co-ran the scrum with the CTO and was the main developer on the blockchain payment checkout, payment screen to API.",
+      "Founding partner on the in-store desktop app, remote across time zones. The macOS build couldn't ship; I fixed code-signing, notarisation and auto-update, then automated and documented the release so anyone on the team could ship. I ran the team's planning with the CTO and was the main developer on the blockchain payment checkout, payment screen to API.",
     mark: {
       phrase: "fixed code-signing, notarisation and auto-update",
       kind: "highlight",
