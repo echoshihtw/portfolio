@@ -123,15 +123,10 @@ about, then the two bullets the summary's hooks cash out into, then the
 architecture, then the bug. A reader who stops after three bullets has the
 whole case.
 
-Seven bullets, not six. The BFF and the RBAC were merged into one on the first
-pass and split again the same day, once the section was reviewed against the
-XYZ formula Google hiring is built on: accomplished X, as measured by Y, by
-doing Z. Merged, that bullet made two arguments and measured neither, and
-"seven roles, 26 capability flags" only looked like a measure; it sizes the
-thing built rather than naming what changed. Split, the access half gets the
-before-state Echo supplied on 2026-09-16, that the rules were scattered and
-every change meant stopping to re-reason the whole flow, and the BFF half gets
-its constraint back.
+Five bullets. The permission map and the BFF share one bullet: the map is
+the change, with the before-state Echo supplied on 2026-09-16 (the rules were
+scattered, so every change meant rethinking the whole flow), and the BFF is
+one sentence on where login runs.
 
 The four principles behind the map are Echo's own brief, in her words: easy to
 maintain, easy to read, simple, scalable. None of them is on the page, because
