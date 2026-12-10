@@ -17,7 +17,7 @@ export const projectsConfig: Projects = [
       descriptor: "personal finance app, Flutter",
       role: "Founder",
       bullets: [
-        "Built it alone to plan two years abroad on my savings. Live on the App Store, in 6 languages and 6 currencies",
+        "Built it alone, for myself, to plan two years abroad on my savings. Live on the App Store, in 6 languages and 6 currencies",
       ],
     },
     linkLabel: "See the app →",
