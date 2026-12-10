@@ -44,7 +44,7 @@ export const skillBuckets: SkillBucket[] = [
       { name: "Python" },
       { name: "Node.js" },
       { name: "Postgres" },
-      { name: "ArangoDB (document + graph)" },
+      { name: "ArangoDB" },
       { name: "Supabase" },
       { name: "RabbitMQ" },
       { name: "SQLite" },

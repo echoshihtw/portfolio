@@ -122,7 +122,7 @@ shortened so each line ends on its own line in the PDF.
 
 Product engineer with four years in React and TypeScript, building software people don't have to learn.
 
-Frontend and the delivery path under it: a module template for the team, a five-minute release a non-engineer runs.
+I build the frontend, and the setup that ships it: a module template for the team, a five-minute release a non-engineer runs.
 
 I was the user first, and I still am.
 
@@ -215,9 +215,9 @@ background-check forms, not here. -->
 
 Full-Stack Engineer, Internal Platform · _Taipei, Taiwan · Dec 2024 – Jul 2026_
 
-- **Wrote the whole Next.js / TypeScript frontend** of an internal platform for the UK construction sector (ISO 19650), one of two engineers. Wrote the spec and kept to it; phase one shipped on the agreed date in July 2026.
+- **Wrote the whole Next.js / TypeScript frontend** of an internal platform for the UK construction sector, one of two engineers. Wrote the spec and kept to it; phase one shipped on the agreed date in July 2026.
 - **A backend task went from a week to two days.** The backend was one `main.py`. While its author was on leave, planned how to split it; together we turned it into a modular monolith in two weeks: seven modules talking over RabbitMQ, a template for new ones, a CI check and a shared Postman collection.
-- **A deploy went from a full day to five minutes, run by someone who is not an engineer.** Before, a non-technical stakeholder cloned the repo onto an Ubuntu server over SSH and fixed missing packages by hand. Now CI builds the image once to GHCR on merge to main. On the server, `make run` pulls it from GHCR, with one `.env` and compose file. Same for frontend and backend, staging and production.
+- **A deploy went from a full day to five minutes, run by someone who is not an engineer.** Before, a non-engineer cloned the repo onto an Ubuntu server over SSH and fixed missing packages by hand. Now CI builds the image once to GHCR on merge to main. On the server, `make run` pulls it from GHCR, with one `.env` and compose file. Same for frontend and backend, staging and production.
 - **Permission changes stopped being a redesign.** The rules were scattered, so every change meant rethinking the whole flow. Now one map links seven roles to 26 permission flags. A new role is one entry. Services check the flag, not the role. Login goes through a BFF, so credentials never reach the browser.
 - After the refactor, every first login failed: an old RabbitMQ consumer was taking the lookups. Fixed with a database check at startup.
 
@@ -225,13 +225,13 @@ Full-Stack Engineer, Internal Platform · _Taipei, Taiwan · Dec 2024 – Jul 20
 
 Full Stack Engineer & Founding Partner · _Singapore · Remote · Aug 2024 – Oct 2024_
 
-- Founding partner on the in-store Electron app; co-ran the scrum with the CTO. Got **macOS code-signing, notarisation and auto-update** working, then automated and documented releases. Main developer on its **blockchain payment checkout**.
+- Founding partner on the in-store Electron app; ran the team's planning with the CTO. Got **macOS code-signing, notarisation and auto-update** working, then automated and documented releases. Main developer on its **blockchain payment checkout**.
 
 ## Find Recruiter
 
 Software Engineer · _Taipei, Taiwan · Aug 2022 – May 2024_
 
-- Led the frontend of a **B2B and B2C recruitment and ATS platform** in React and Redux-Saga, two engineers under the CTO. Led its move to TypeScript in steps: within a year almost all new code was TypeScript.
+- Led the frontend of a **hiring platform for companies and job seekers** in React and Redux-Saga, two engineers under the CTO. Led its move to TypeScript in steps: within a year almost all new code was TypeScript.
 - Built the **Server-Sent Events** stream that brought AI-generated drafts into the frontend.
 
 ## Independent / Freelance Engineering
@@ -247,7 +247,7 @@ expectation and the per-item months carry the detail. -->
 
 Software Engineer · _Remote · 2020 – 2024 · side projects and short contracts_
 
-- Built the Next.js frontend for a **Bitcoin coin-selection research tool** with a BDK core maintainer, July to August 2023.
+- Built the Next.js frontend for a **Bitcoin coin-selection research tool** with a Bitcoin developer, July to August 2023.
 - Bug fixing and UX on a **BigCommerce** storefront for Bdigital, June to August 2024, in vanilla JavaScript, HTML and CSS.
 
 # Projects
