@@ -7,6 +7,7 @@
 %   Posting says "frontend"          -> Frontend Engineer
 %   Senior vacancy                   -> Senior Product Engineer
 %   Full-stack vacancy               -> Full-Stack Engineer
+%   Design-engineer vacancy          -> Design Engineer
 %   Platform / infra vacancy         -> Software Engineer, Platform & Delivery
 %   Freelance / contract             -> Independent Product Engineer
 %
