@@ -131,7 +131,7 @@ export const experiencePortfolio: Record<
   },
   "SPIN.FASHION by Lablaco": {
     story:
-      "Founding partner on the in-store desktop app, remote across time zones. The macOS build couldn't ship; I fixed code-signing, notarisation and auto-update, then automated and documented the release so anyone on the team could ship. I co-ran the scrum with the CTO and was the main developer on the blockchain payment checkout, payment screen to API.",
+      "Founding partner on the in-store desktop app, remote across time zones. The macOS build couldn't ship; I fixed code-signing, notarisation and auto-update, then automated and documented the release so anyone on the team could ship. I ran the team's planning with the CTO and was the main developer on the blockchain payment checkout, payment screen to API.",
     mark: {
       phrase: "fixed code-signing, notarisation and auto-update",
       kind: "highlight",
