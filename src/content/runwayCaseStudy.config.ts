@@ -31,7 +31,7 @@ export const runwayCaseStudy = {
       menu: "Version 1.0",
       heading: "I shipped it, and didn't use it.",
       body: [
-        "Version 1.0 asked you to log every coffee and every bill. I shipped it for a hackathon, two weeks before the deadline. Then I noticed I wasn't using it, and neither were the friends who tried it.",
+        "I heard about a hackathon two weeks before it closed, and went for it. The version I shipped, 1.0, asked you to log every coffee and every bill. Then I noticed I wasn't using it, and neither were the friends who tried it.",
       ],
     },
     {
@@ -56,9 +56,11 @@ export const runwayCaseStudy = {
       id: "learned",
       menu: "Lesson",
       heading: "What I learned.",
-      body: ["Build the thing you'll use yourself. The first time, I didn't."],
+      body: [
+        "I built it how I thought it should be, but it turned out not practical enough.",
+      ],
       mark: {
-        phrase: "Build the thing you'll use yourself.",
+        phrase: "not practical enough",
         kind: "highlight",
       } as Mark,
     },
@@ -67,7 +69,8 @@ export const runwayCaseStudy = {
       menu: "Now",
       heading: "The first version I want to use.",
       body: [
-        "Seven months after the spreadsheet, I use it every week. It's finally in a place I'm happy with. Not done, but stable enough to build on.",
+        "Seven months after the spreadsheet, I use it every week. I'm happy with it. Not done, but stable enough to build on.",
+        "I had a picture of how it should be. AI made it happen faster.",
       ],
       mark: { phrase: "stable enough to build on", kind: "line" } as Mark,
     },
