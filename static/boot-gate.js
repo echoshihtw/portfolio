@@ -44,6 +44,10 @@
   // waits still underneath. The curtain eases toward the hand each frame, so
   // a notched wheel glides instead of jumping. When the hand stops, it snaps:
   // past a tenth of the screen (one wheel notch) it rises, otherwise it drops back.
+  const FOLLOW = 0.35; // share of the gap to the hand closed each frame
+  const STILL_MS = 90; // no movement for this long means the hand has stopped
+  const LIFT_AT = 0.1; // share of the screen pulled that lifts it
+  const RISE_PX = 64; // how much further it rises as it fades
   let target = 0;
   let pulled = 0;
   let frame = 0;
@@ -56,13 +60,13 @@
     target = Math.min(Math.max(target + by, 0), innerHeight);
     if (!frame) frame = requestAnimationFrame(follow);
     clearTimeout(settleTimer);
-    settleTimer = setTimeout(settle, 90);
+    settleTimer = setTimeout(settle, STILL_MS);
   }
 
   function follow() {
     frame = 0;
     if (dismissed) return;
-    pulled += (target - pulled) * 0.35;
+    pulled += (target - pulled) * FOLLOW;
     if (Math.abs(target - pulled) < 0.5) pulled = target;
     gate.style.transform = `translateY(${-pulled}px)`;
     if (pulled !== target) frame = requestAnimationFrame(follow);
@@ -70,7 +74,7 @@
 
   function settle() {
     if (dismissed || !target) return;
-    if (target > innerHeight / 10) return lift();
+    if (target > innerHeight * LIFT_AT) return lift();
     cancelAnimationFrame(frame);
     frame = 0;
     const from = pulled;
@@ -96,7 +100,7 @@
     // It rises a little further and fades as it goes: a short move, so the
     // eye stays free for the hero, which starts once it has gone.
     const from = pulled;
-    const rise = Math.min(innerHeight * 0.08, 64);
+    const rise = Math.min(innerHeight * 0.08, RISE_PX);
     gate
       .animate(
         [
@@ -139,7 +143,9 @@
   enterBtn.addEventListener("click", lift);
   // A scroll or a swipe pulls the curtain, and a key that moves down the page
   // lifts it, so the most natural move never meets a wall.
-  gate.addEventListener("wheel", (e) => pull(e.deltaY), { passive: true });
+  // Firefox can count a wheel notch in lines or pages, not pixels.
+  const wheelPx = (e) => e.deltaY * [1, 40, innerHeight][e.deltaMode];
+  gate.addEventListener("wheel", (e) => pull(wheelPx(e)), { passive: true });
   let touchY = null;
   gate.addEventListener("touchstart", (e) => (touchY = e.touches[0].clientY), {
     passive: true,
@@ -154,6 +160,7 @@
     },
     { passive: true }
   );
+  gate.addEventListener("touchcancel", settle, { passive: true });
   gate.addEventListener("touchend", settle, {
     passive: true,
   });
