@@ -100,7 +100,7 @@ so a rewrite keeps the fact.
 - **Gallery** (`galleryPage.config.ts`): its heading, one line of provenance,
   the lead painting, and one way back to the software.
 - **Blog** (`src/posts/`): working notes, each on what broke, what it turned out
-  to be, and what she took from it.
+  to be, and what she took from it. Listed newest first, with no manual order.
 - **Footer** (`Footer.svelte`): that she is available remote, her country and
   time zone, and her hours,
   email, a call, the site's source, GitHub, LinkedIn and Instagram, and a way to

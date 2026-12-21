@@ -1,16 +1,7 @@
 import { SITE_ORIGIN, SITE_NAME } from "$lib/seo";
+import { publishedPosts } from "$lib/posts";
 
 export const prerender = true;
-
-type PostModule = {
-  metadata: {
-    title: string;
-    date: string;
-    excerpt: string;
-    order?: number;
-    draft?: boolean;
-  };
-};
 
 const escapeXml = (s: string) =>
   s.replace(
@@ -26,21 +17,7 @@ const escapeXml = (s: string) =>
   );
 
 export function GET() {
-  const modules = import.meta.glob<PostModule>("/src/posts/*.md", {
-    eager: true,
-  });
-
-  const posts = Object.entries(modules)
-    .filter(([, mod]) => !mod.metadata.draft)
-    .map(([path, mod]) => ({
-      slug: path.replace("/src/posts/", "").replace(".md", ""),
-      ...mod.metadata,
-    }))
-    // Newest first: a feed is chronological, unlike the index, which is
-    // ordered editorially by `order`.
-    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
-
-  const items = posts
+  const items = publishedPosts
     .map(
       (p) => `    <item>
       <title>${escapeXml(p.title)}</title>

@@ -3,7 +3,6 @@ title: Don't fight the tool's defaults
 seoTitle: "release-please: Cannot read properties of undefined (reading 'replace')"
 date: 2026-07-08
 excerpt: "A flag that looked cosmetic, `include-component-in-tag: false`, was actually emptying a value release-please's node logic depends on internally. No amount of correct configuration fixed that. The fix was a release type whose internal model never needed the value to begin with."
-order: 1
 ---
 
 The repo was already cutting releases, tagged `web-app@0.1.0`. I wanted them to read `v1.0.0` instead, so I changed the config. I spent most of a day discovering why that wasn't a setting I had got wrong: it was the default, working as designed, and I was the one deviating from it.
