@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { AUTHOR_NAME } from "$lib/seo";
   import { base } from "$app/paths";
   import Seo from "$lib/components/Seo.svelte";
   import type { PageData } from "./$types";
@@ -35,7 +36,7 @@
 
     <p class="blog-post-meta mono">
       {formatDate(data.meta.date)} ·
-      <span class="blog-post-author">Echo Shih</span>
+      <span class="blog-post-author">{AUTHOR_NAME}</span>
     </p>
     <h1>{data.meta.title}</h1>
 

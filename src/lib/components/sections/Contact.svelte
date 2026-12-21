@@ -10,9 +10,9 @@
   import { trackEmail, trackResume } from "$lib/analytics";
 
   // The page's one door, at the end: email about a role, the résumé beside
-  // it, and any other kind of message as a quiet link under them.
-  // Analytics keeps the "about" places it had when this sat inside Who I
-  // am, so the numbers stay comparable.
+  // it, and any other kind of message as a quiet link under them. The
+  // analytics names start with "about" so the numbers stay comparable over
+  // time.
   const [main, ...others] = closingConfig.paths;
 </script>
 
@@ -36,7 +36,6 @@
           kind={closingConfig.leadMark.kind}
         />
       </p>
-      <p class="body">{closingConfig.body}</p>
       <div class="actions">
         <a
           class="btn btn-ink"
@@ -56,21 +55,25 @@
       </div>
       <p class="ways">
         {closingConfig.ways}
-        {#each others as path, i}{#if i > 0}<span
-              class="sep"
-              aria-hidden="true"
+        {#each others as path, i}
+          <!-- The dot travels with the link after it, so a wrap never
+               leaves it at the end of a line. -->
+          <span class="way">
+            {#if i > 0}<span
+                class="sep"
+                aria-hidden="true"
+              >
+                ·
+              </span>{/if}
+            <a
+              class="link-cta"
+              href={mailtoWithSubject(closingConfig.email, path.subject)}
+              on:click={() => trackEmail(`about-${path.key}`)}
             >
-              ·
-            </span>{/if}
-          <a
-            class="link-cta"
-            href={mailtoWithSubject(closingConfig.email, path.subject)}
-            on:click={() => trackEmail(`about-${path.key}`)}
-          >
-            {path.label}
-          </a>{/each}
+              {path.label}
+            </a>
+          </span>{/each}
       </p>
-      <p class="start">{closingConfig.projectStart}</p>
     </div>
   </div>
 </section>
@@ -109,14 +112,6 @@
     letter-spacing: -0.03em;
   }
 
-  .body {
-    margin: calc(var(--space-3) * -1) 0 0;
-    max-width: 44ch;
-    font-size: var(--text-lg);
-    line-height: 1.5;
-    text-wrap: balance;
-  }
-
   .actions {
     display: flex;
     flex-wrap: wrap;
@@ -124,18 +119,12 @@
     gap: var(--space-3);
   }
 
-  .sep {
-    margin: 0 0.6em;
+  .way {
+    white-space: nowrap;
   }
 
-  /* One typeface in the line, like the links in it. */
-  .start {
-    margin: 0;
-    max-width: 46ch;
-    font-size: var(--text-sm);
-    line-height: 1.6;
-    color: var(--muted);
-    text-wrap: balance;
+  .sep {
+    margin: 0 0.6em;
   }
 
   .ways {

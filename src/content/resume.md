@@ -27,7 +27,7 @@ after any change: each line must end on its own line. -->
 
 Product engineer with four years in React and TypeScript, building software people don't have to learn.
 
-I build the frontend, and the setup that ships it: a module template for the team, a five-minute release a non-engineer runs.
+I set up how it ships: a module template for the team, a five-minute release a non-engineer runs.
 
 I got into software after struggling with outdated school systems as a teaching assistant.
 
@@ -55,7 +55,7 @@ Full-Stack Engineer, Internal Platform · _Taipei, Taiwan · Dec 2024 – Jul 20
 
 ## SPIN.FASHION by Lablaco
 
-Full Stack Engineer & Founding Partner · _Singapore · Remote · Aug 2024 – Oct 2024_
+Full-Stack Engineer & Founding Partner · _Singapore · Remote · Aug 2024 – Oct 2024_
 
 - Founding partner on the in-store Electron app; ran the team's planning with the CTO. GitHub Actions wasn't available, so I wrote a script that **signs and notarises the macOS build**, and the step-by-step guide the team released with. Main developer on its **blockchain payment checkout**.
 

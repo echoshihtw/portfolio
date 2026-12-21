@@ -102,4 +102,3 @@ Each is one situation and what a good site does. Graded against DESIGN.md.
 67. A visitor wants to talk about a project, not a role. Expected: a quiet link emails with a project subject.
 68. A visitor reaches the end of the home page. Expected: one centred close, words only, with the email and the résumé.
 69. A company wants to hire her as a contractor, not an employee. Expected: Contact offers a quiet link to email about a contract, with its own subject.
-70. A founder wants to know what working with her looks like before writing. Expected: Contact says how a project starts: a one-week paid scoping with a plan, a first working piece and a fixed quote.

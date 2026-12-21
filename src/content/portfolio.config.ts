@@ -15,8 +15,10 @@ type HeadlinePart = { text: string; mark?: boolean };
 // equal. Declared up here because heroConfig is defined long before
 // closingConfig, so heroConfig cannot reach into it.
 const ROLE_SUBJECT = "Product engineering role";
-// One address and one résumé file for every door on the page.
-const EMAIL = "echoshihtw@gmail.com";
+// Her name as the site writes it, and one address and one résumé file for
+// every door on the page.
+export const NAME = "Echo Shih";
+export const EMAIL = "echoshihtw@gmail.com";
 // The résumé file, named for the title the site uses. The build script reads
 // it from here; vercel.json redirects the old names to it.
 export const RESUME = "Chun-Yu-Echo-Shih-Product-Engineer.pdf";
@@ -40,13 +42,7 @@ export const heroConfig: {
   // asking. The cover names her city, and the footer her hours. Availability
   // stays last: the hero marks the last fact with the blue dot. Her name
   // comes first: the signature in the header can't be read as one.
-  remoteOpen: [
-    "Echo Shih",
-    "Product engineer",
-    "Remote",
-    "UTC+8",
-    "Available now",
-  ],
+  remoteOpen: [NAME, "Product engineer", "Remote", "UTC+8", "Available now"],
 
   // Her three habits, as a quiet slogan: check before trusting, find the right
   // level of abstraction, leave it simpler for the next person. The page
@@ -56,7 +52,7 @@ export const heroConfig: {
   // Her own line, from the voice interview on 2026-10-19: "I make software
   // you don't have to learn."
   // "don't" is the word the hero writes in after the cover, under the
-  // highlighter. A blue pen line runs under "learn"; the cover's dot lands on its full stop.
+  // highlighter. A blue pen line runs under "learn".
   headline: [
     { text: "I make software you " },
     { text: "don't", mark: true },
@@ -83,12 +79,11 @@ export const heroConfig: {
 };
 
 // The Contact section at the end, so a reader who is convinced does not
-// have to scroll back up to act. One door (Email me) and the résumé, then
-// a subject for each kind of message.
+// have to scroll back up to act. One line in her voice, one door (email
+// about a role) and the résumé, then a subject for each kind of message.
 export const closingConfig = {
   lead: "I like to untangle things.",
   leadMark: { phrase: "untangle", kind: "circle" },
-  body: "Give me the part nobody's scoped yet and I'll work out what it should be, build it, and keep it simple enough for the next person to change.",
   email: EMAIL,
   resume: RESUME,
   // The kinds of work are the links below it, so the heading stays short.
@@ -97,10 +92,6 @@ export const closingConfig = {
   // under it. Each carries its own subject, so the inbox shows which kind of
   // message it is before it is opened.
   ways: "or email",
-  // How a project with her starts, so a founder sees the first step before
-  // writing. Her choice on 2026-11-05: a small paid start, not a paid call.
-  projectStart:
-    "Projects start with a one-week paid scoping: a plan, a first working piece, and a fixed quote for the rest.",
   paths: [
     { key: "role", label: "about a role", subject: ROLE_SUBJECT },
     { key: "contract", label: "about a contract", subject: "Contract work" },

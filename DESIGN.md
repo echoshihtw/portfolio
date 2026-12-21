@@ -94,9 +94,10 @@ so a rewrite keeps the fact.
   and five parts in story order: Background, What changed, How I work, With AI,
   Outside work. How I work holds habits a reader can check, not adjectives.
 - **Contact** (`portfolio.config.ts`, `closingConfig`): that she is available for
-  work now, one line on what she takes on, a main button
-  that emails with a role subject, the résumé, and quiet links that email with a
-  contract subject and a project subject, then how a project starts.
+  work now, one line in her voice with nothing under it (the page above is the
+  proof), a main button that emails with a role subject, the résumé, and quiet
+  links that email with a contract subject and a project subject. How a project
+  starts and what it costs is left to the first email.
 - **Gallery** (`galleryPage.config.ts`): its heading, one line of provenance,
   the lead painting, and one way back to the software.
 - **Blog** (`src/posts/`): working notes, each on what broke, what it turned out

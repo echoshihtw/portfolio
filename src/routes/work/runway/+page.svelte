@@ -30,7 +30,7 @@
 </script>
 
 <Seo
-  title="Echo Shih · Runway case study"
+  title="Runway case study"
   description={c.lede}
   path={c.path}
 />
