@@ -1,5 +1,4 @@
 <script lang="ts">
-  import { AUTHOR_NAME } from "$lib/seo";
   import { Doodle, Mark, Marked } from "$lib/pens";
   import { base } from "$app/paths";
   import Seo from "$lib/components/Seo.svelte";
@@ -21,7 +20,7 @@
 </script>
 
 <Seo
-  title="{AUTHOR_NAME} · Paintings"
+  title="Paintings"
   description="Painting since 2012, mostly at a desk or on the way somewhere. A degree in Italian language and culture, and three months at Accademia del Giglio in Florence."
   path="/gallery"
 />
