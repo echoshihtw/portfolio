@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { AUTHOR_NAME } from "$lib/seo";
   import { base } from "$app/paths";
   import Seo from "$lib/components/Seo.svelte";
   import { Marked } from "$lib/pens";
@@ -30,7 +31,7 @@
 </script>
 
 <Seo
-  title="Echo Shih · Runway case study"
+  title="{AUTHOR_NAME} · Runway case study"
   description={c.lede}
   path={c.path}
 />

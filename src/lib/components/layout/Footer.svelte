@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { AUTHOR_NAME } from "$lib/seo";
   import Icon from "@iconify/svelte";
   import ThemeSwitch from "../ThemeSwitch.svelte";
   import Signature from "../Signature.svelte";
@@ -45,7 +46,7 @@
     },
   ];
 
-  const sourceUrl = "https://github.com/echoshihtw/portfolio";
+  const sourceUrl = `${githubUrl}/portfolio`;
 
   // The header's theme toggle is hidden on a phone, where the bar has no
   // room for it, and shown here instead, beside go-to-top: a smooth scroll
@@ -183,7 +184,7 @@
         Replay intro card
       </button>
 
-      <p class="mono">© {year} Echo Shih</p>
+      <p class="mono">© {year} {AUTHOR_NAME}</p>
 
       <!-- Phone only; on wider screens these are in the header. -->
       <div class="footer-tools">

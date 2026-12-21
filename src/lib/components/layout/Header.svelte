@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { AUTHOR_NAME } from "$lib/seo";
   import { base } from "$app/paths";
   import { page } from "$app/stores";
   import ThemeSwitch from "../ThemeSwitch.svelte";
@@ -63,7 +64,7 @@
   <a
     href={base || "/"}
     class="logo"
-    aria-label="Echo Shih, home"
+    aria-label="{AUTHOR_NAME}, home"
   >
     <Signature label="" />
   </a>
