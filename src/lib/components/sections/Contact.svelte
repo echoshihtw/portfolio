@@ -36,7 +36,6 @@
           kind={closingConfig.leadMark.kind}
         />
       </p>
-      <p class="body">{closingConfig.body}</p>
       <div class="actions">
         <a
           class="btn btn-ink"
@@ -75,7 +74,6 @@
             </a>
           </span>{/each}
       </p>
-      <p class="start">{closingConfig.projectStart}</p>
     </div>
   </div>
 </section>
@@ -114,14 +112,6 @@
     letter-spacing: -0.03em;
   }
 
-  .body {
-    margin: calc(var(--space-3) * -1) 0 0;
-    max-width: 44ch;
-    font-size: var(--text-lg);
-    line-height: 1.5;
-    text-wrap: balance;
-  }
-
   .actions {
     display: flex;
     flex-wrap: wrap;
@@ -135,16 +125,6 @@
 
   .sep {
     margin: 0 0.6em;
-  }
-
-  /* One typeface in the line, like the links in it. */
-  .start {
-    margin: 0;
-    max-width: 46ch;
-    font-size: var(--text-sm);
-    line-height: 1.6;
-    color: var(--muted);
-    text-wrap: balance;
   }
 
   .ways {
