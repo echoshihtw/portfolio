@@ -52,7 +52,7 @@ export const heroConfig: {
   // Her own line, from the voice interview on 2026-10-19: "I make software
   // you don't have to learn."
   // "don't" is the word the hero writes in after the cover, under the
-  // highlighter. A blue pen line runs under "learn"; the cover's dot lands on its full stop.
+  // highlighter. A blue pen line runs under "learn".
   headline: [
     { text: "I make software you " },
     { text: "don't", mark: true },
@@ -94,7 +94,7 @@ export const closingConfig = {
   // message it is before it is opened.
   ways: "or email",
   // How a project with her starts, so a founder sees the first step before
-  // writing. Her choice on 2026-11-05: a small paid start, not a paid call.
+  // writing. Her choice: a small paid start, not a paid call.
   projectStart:
     "Projects start with a one-week paid scoping: a plan, a first working piece, and a fixed quote for the rest.",
   paths: [
