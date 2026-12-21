@@ -17,7 +17,7 @@ export const experience: ExperienceItem[] = [
       "**Wrote the whole Next.js / TypeScript frontend** of an internal platform for the UK construction sector, one of two engineers. Wrote the spec and kept to it; phase one shipped on the agreed date in July 2026.",
       "**Made the backend simple enough for a non-engineer to work in.** It was one `main.py` with nothing to reuse. With its author, split it into a modular monolith in two weeks: seven modules, shared functions and database queries, a template for new modules. After that, a colleague's small fixes and debugging went much faster.",
       "**A deploy went from a full day to five minutes, run by someone who is not an engineer.** Before, a non-engineer cloned the repo onto an Ubuntu server over SSH and fixed missing packages by hand. Now CI builds the image once to GHCR on merge to main. On the server, `make run` pulls it from GHCR, with one `.env` and compose file. Same for frontend and backend, staging and production.",
-      "**Permission changes stopped being a redesign.** The rules were scattered, so every change meant rethinking the whole flow. Designed one map that links seven roles to 26 permission flags. A new role is one entry. Services check the flag, not the role. Login goes through a BFF, so credentials never reach the browser.",
+      "**Permission changes stopped being a redesign.** The rules were scattered, so every change meant rethinking the whole flow. Designed one map that links seven roles to 26 permission flags. A new role is one entry. Services check the flag, not the role. Login goes through a BFF I wrote in Next.js, so login tokens never reach the browser's JavaScript.",
       "After the refactor, every user's first login failed. My mistake: the staging RabbitMQ was still running in Docker, and I forgot to switch over. Added a startup check so a service stops if it's connected to the wrong one."
     ]
   },
@@ -26,7 +26,7 @@ export const experience: ExperienceItem[] = [
     "role": "Full Stack Engineer & Founding Partner",
     "date": "Singapore · Remote · Aug 2024 – Oct 2024",
     "highlights": [
-      "Founding partner on the in-store Electron app; ran the team's planning with the CTO. Got **macOS code-signing, notarisation and auto-update** working, then automated and documented releases. Main developer on its **blockchain payment checkout**."
+      "Founding partner on the in-store Electron app; ran the team's planning with the CTO. GitHub Actions wasn't available, so I wrote a script that **signs and notarises the macOS build**, and the step-by-step guide the team released with. Main developer on its **blockchain payment checkout**."
     ]
   },
   {
