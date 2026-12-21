@@ -21,11 +21,11 @@
   const sentence = heroConfig.headline.map((p) => p.text).join("");
 
   // The hero's one move, once, after the cover: a still beat, the caret
-  // blinks where "don't" goes, "don't" arrives as the words after it slide
-  // to their new places, then the highlighter sweeps behind it. Without the
+  // blinks twice where "don't" goes, "don't" arrives as the words after it
+  // slide to their new places, then the highlighter sweeps behind it. Without the
   // cover, or with Reduce Motion, the sentence is simply there.
   let state: "done" | "waiting" | "caret" | "in" = "done";
-  // The highlighter sweeps just after "don't" arrives; the pen draws once
+  // The highlighter sweeps as "don't" lands; the pen draws once
   // the highlighter has finished. Both read the motion scale on mount.
   $: drawn = state === "in" || state === "done";
   let sweepDelay = 0;
@@ -39,11 +39,11 @@
     state = "waiting";
     const root = getComputedStyle(document.documentElement);
     const ms = (name: string) => parseFloat(root.getPropertyValue(name));
-    sweepDelay = ms("--motion-short");
+    sweepDelay = ms("--motion-long");
     penDelay = sweepDelay + ms("--motion-long");
     const play = () => {
       setTimeout(() => (state = "caret"), ms("--motion-medium"));
-      setTimeout(insert, ms("--motion-medium") + ms("--motion-long"));
+      setTimeout(insert, ms("--motion-medium") + 2 * ms("--motion-long"));
     };
     document.addEventListener("cover:gone", play, { once: true });
     return () => document.removeEventListener("cover:gone", play);
@@ -66,7 +66,7 @@
         ],
         {
           duration: parseFloat(
-            getComputedStyle(w).getPropertyValue("--motion-base")
+            getComputedStyle(w).getPropertyValue("--motion-long")
           ),
           easing: getComputedStyle(w).getPropertyValue("--motion-enter"),
         }
@@ -197,7 +197,7 @@
   }
 
   [data-state="in"] .insert {
-    animation: arrive var(--motion-base) var(--motion-enter) backwards;
+    animation: arrive var(--motion-long) var(--motion-enter) backwards;
   }
 
   @keyframes arrive {
@@ -218,7 +218,7 @@
   }
 
   [data-state="caret"] .caret {
-    animation: blink var(--motion-long) steps(1) 1;
+    animation: blink var(--motion-long) steps(1) 2;
   }
 
   @keyframes blink {
