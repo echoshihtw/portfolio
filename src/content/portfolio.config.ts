@@ -16,7 +16,7 @@ type HeadlinePart = { text: string; mark?: boolean };
 // closingConfig, so heroConfig cannot reach into it.
 const ROLE_SUBJECT = "Product engineering role";
 // One address and one résumé file for every door on the page.
-const EMAIL = "echoshihtw@gmail.com";
+export const EMAIL = "echoshihtw@gmail.com";
 // The résumé file, named for the title the site uses. The build script reads
 // it from here; vercel.json redirects the old names to it.
 export const RESUME = "Chun-Yu-Echo-Shih-Product-Engineer.pdf";
