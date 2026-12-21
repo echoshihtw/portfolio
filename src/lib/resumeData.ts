@@ -23,7 +23,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     "company": "SPIN.FASHION by Lablaco",
-    "role": "Full Stack Engineer & Founding Partner",
+    "role": "Full-Stack Engineer & Founding Partner",
     "date": "Singapore · Remote · Aug 2024 – Oct 2024",
     "highlights": [
       "Founding partner on the in-store Electron app; ran the team's planning with the CTO. GitHub Actions wasn't available, so I wrote a script that **signs and notarises the macOS build**, and the step-by-step guide the team released with. Main developer on its **blockchain payment checkout**."
