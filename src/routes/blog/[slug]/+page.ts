@@ -1,35 +1,17 @@
 import { error } from "@sveltejs/kit";
 import type { Component } from "svelte";
 import type { PageLoad } from "./$types";
+import { publishedPosts, type PostMeta } from "$lib/posts";
 
 export const prerender = true;
 
-type PostMeta = {
-  title: string;
-  seoTitle?: string;
-  date: string;
-  excerpt: string;
-  draft?: boolean;
-};
-
 const modules = import.meta.glob("/src/posts/*.md");
-// Eager companion glob, metadata only, so entries() can read frontmatter
-// without awaiting every module.
-const metas = import.meta.glob<{ metadata: PostMeta }>("/src/posts/*.md", {
-  eager: true,
-});
 
-function slugOf(path: string) {
-  return path.replace("/src/posts/", "").replace(".md", "");
-}
-
-// Drafts are left out of the prerender, so they are never built and simply
-// do not exist in production. They stay reachable on the dev server, which
-// is what makes previewing an unpublished post possible.
+// Drafts are left out of the prerender, so they never exist in production.
+// The dev server still renders them, which is how an unpublished post is
+// previewed.
 export function entries() {
-  return Object.entries(metas)
-    .filter(([, mod]) => !mod.metadata.draft)
-    .map(([path]) => ({ slug: slugOf(path) }));
+  return publishedPosts.map(({ slug }) => ({ slug }));
 }
 
 export const load: PageLoad = async ({ params }) => {

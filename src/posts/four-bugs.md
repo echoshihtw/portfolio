@@ -2,7 +2,6 @@
 title: "Screenshots found what 260 tests missed"
 date: "2026-08-21"
 excerpt: "260 tests passed. Four screenshots of Clio found four bugs."
-order: 2
 draft: false
 ---
 

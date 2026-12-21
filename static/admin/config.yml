@@ -63,13 +63,6 @@ collections:
           widget: text,
           hint: "One line on the index: what the post is actually about, not a teaser.",
         }
-      - {
-          name: order,
-          label: Display order,
-          widget: number,
-          value_type: int,
-          hint: "Editorial ranking on the index, lowest first. Not the date: a stronger older post can still lead.",
-        }
       # Sveltia treats a field named `body` as the file's main content;
       # everything else above is frontmatter. `markdown` rather than
       # `richtext` so code fences stay raw instead of being reformatted

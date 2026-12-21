@@ -2,7 +2,6 @@
 title: "The two minutes before a client sits down"
 date: "2026-09-14"
 excerpt: "A salon app that covers the two minutes before a client sits down, and stops."
-order: 3
 draft: true
 ---
 
