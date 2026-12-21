@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { AUTHOR_NAME } from "$lib/seo";
   import { base } from "$app/paths";
   import { page } from "$app/stores";
   import ThemeSwitch from "../ThemeSwitch.svelte";
@@ -8,9 +9,8 @@
   import { mailtoWithSubject } from "$lib/contactLinks";
   import { trackEmail, trackResume } from "$lib/analytics";
 
-  // The v6 header: her signature, and five places to go. On a phone the
-  // links fold into one Menu button; the theme switch lives in the footer
-  // there, as before.
+  // Her signature, and five places to go. On a phone the links fold into one
+  // Menu button, and the theme switch lives in the footer.
   $: isBlog = $page.route.id?.startsWith("/blog") ?? false;
   $: isGallery = $page.route.id === "/gallery";
 
@@ -63,7 +63,7 @@
   <a
     href={base || "/"}
     class="logo"
-    aria-label="Echo Shih, home"
+    aria-label="{AUTHOR_NAME}, home"
   >
     <Signature label="" />
   </a>

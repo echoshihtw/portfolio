@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { AUTHOR_NAME } from "$lib/seo";
   import { base } from "$app/paths";
 
   /**
@@ -13,7 +14,7 @@
    * Pass label="" where the typeset name sits directly beside it, or a
    * screen reader announces the name twice.
    */
-  export let label: string = "Echo Shih";
+  export let label: string = AUTHOR_NAME;
 </script>
 
 <div

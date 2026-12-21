@@ -15,8 +15,10 @@ type HeadlinePart = { text: string; mark?: boolean };
 // equal. Declared up here because heroConfig is defined long before
 // closingConfig, so heroConfig cannot reach into it.
 const ROLE_SUBJECT = "Product engineering role";
-// One address and one résumé file for every door on the page.
-const EMAIL = "echoshihtw@gmail.com";
+// Her name as the site writes it, and one address and one résumé file for
+// every door on the page.
+export const NAME = "Echo Shih";
+export const EMAIL = "echoshihtw@gmail.com";
 // The résumé file, named for the title the site uses. The build script reads
 // it from here; vercel.json redirects the old names to it.
 export const RESUME = "Chun-Yu-Echo-Shih-Product-Engineer.pdf";
@@ -40,13 +42,7 @@ export const heroConfig: {
   // asking. The cover names her city, and the footer her hours. Availability
   // stays last: the hero marks the last fact with the blue dot. Her name
   // comes first: the signature in the header can't be read as one.
-  remoteOpen: [
-    "Echo Shih",
-    "Product engineer",
-    "Remote",
-    "UTC+8",
-    "Available now",
-  ],
+  remoteOpen: [NAME, "Product engineer", "Remote", "UTC+8", "Available now"],
 
   // Her three habits, as a quiet slogan: check before trusting, find the right
   // level of abstraction, leave it simpler for the next person. The page
@@ -56,7 +52,7 @@ export const heroConfig: {
   // Her own line, from the voice interview on 2026-10-19: "I make software
   // you don't have to learn."
   // "don't" is the word the hero writes in after the cover, under the
-  // highlighter. A blue pen line runs under "learn"; the cover's dot lands on its full stop.
+  // highlighter. A blue pen line runs under "learn".
   headline: [
     { text: "I make software you " },
     { text: "don't", mark: true },
@@ -98,7 +94,7 @@ export const closingConfig = {
   // message it is before it is opened.
   ways: "or email",
   // How a project with her starts, so a founder sees the first step before
-  // writing. Her choice on 2026-11-05: a small paid start, not a paid call.
+  // writing. Her choice: a small paid start, not a paid call.
   projectStart:
     "Projects start with a one-week paid scoping: a plan, a first working piece, and a fixed quote for the rest.",
   paths: [
