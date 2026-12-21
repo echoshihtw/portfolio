@@ -7,12 +7,13 @@ Each is one situation and what a good site does. Graded against DESIGN.md.
 ## First visit and cover
 
 1. A first-time visitor opens echoshih.com. Expected: the cover shows her name and the blue full stop, nothing else competing, and one way in.
-2. The visitor presses Enter. Expected: the cover leaves, the blue dot travels to the full stop of "learn.", the headline arrives around it, then "don't" is written in under the highlighter and a blue pen line is drawn under "learn".
-3. The visitor scrolls the wheel on the cover instead of pressing Enter. Expected: it enters, and the page lands at the top, not partway down.
+2. The visitor presses Enter. Expected: the cover rises a little and fades, the headline is already in place, the caret blinks twice, then "don't" is written in under the highlighter and a blue pen line is drawn under "learn".
+3. The visitor scrolls the wheel on the cover instead of pressing Enter. Expected: the cover follows the scroll like a curtain, one notch is enough to lift it, and the page lands at the top, not partway down.
+   3a. The visitor starts a slow trackpad scroll and stops early. Expected: the cover drops back and waits.
 4. The visitor reloads the home page in the same tab after entering. Expected: no cover again; it shows once per tab.
 5. Someone opens a link to echoshih.com/#about. Expected: no cover; it goes straight to Who I am.
 6. A visitor arrives on a blog post from a search result. Expected: no cover; the post shows at once.
-7. A visitor with Reduce Motion on presses Enter. Expected: the cover goes at once, with no travelling dot and no fade.
+7. A visitor with Reduce Motion on presses Enter or scrolls. Expected: the cover goes at once, with no curtain and no fade.
 8. The visitor does nothing on the cover for a minute. Expected: it waits; nothing moves or leaves on its own.
 
 ## Recruiter skim

@@ -214,14 +214,16 @@ it. Replaying it from the footer, on any page, opens the home page with the
 cover.
 
 While the cover is up, the page behind is out of reach and waits at the top.
-Focus starts on Enter. Enter, Space, the down arrow, a scroll or a swipe up goes
-in. Its blue full stop then travels to the full stop of "learn." while the
-headline arrives around it.
+Focus starts on Enter. The cover is a curtain: a scroll or a swipe pulls it up
+as far as the hand moves, and the page waits still underneath. When the hand
+stops, it snaps. Past a tenth of the screen, one wheel notch, it rises a little
+further and fades out (`--motion-base`); short of that, it drops back
+(`--motion-short`). Enter, Space and the down arrow play the same lift.
 
 The hero has one move of its own, once, after the cover has gone: a still
-beat, a caret blinks after "you", "don't" arrives as the words after it slide
-to their new places, the highlighter sweeps behind it, and the blue pen draws
-its wavy line under "learn". About two seconds, from the motion scale, and never again. Without the cover, or with
+beat, a caret blinks twice after "you", "don't" arrives as the words after it
+slide to their new places (`--motion-long`), the highlighter sweeps behind it as it lands, and the blue pen draws
+its wavy line under "learn". About two and a half seconds, from the motion scale, and never again. Without the cover, or with
 Reduce Motion, the sentence is simply there, and a screen reader hears it
 whole.
 
