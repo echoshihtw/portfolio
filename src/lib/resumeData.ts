@@ -26,7 +26,7 @@ export const experience: ExperienceItem[] = [
     "role": "Full Stack Engineer & Founding Partner",
     "date": "Singapore · Remote · Aug 2024 – Oct 2024",
     "highlights": [
-      "Founding partner on the in-store Electron app; ran the team's planning with the CTO. Got **macOS code-signing and notarisation** working when CI couldn't do it, and wrote the step-by-step guide the team released with. Main developer on its **blockchain payment checkout**."
+      "Founding partner on the in-store Electron app; ran the team's planning with the CTO. GitHub Actions wasn't available, so I wrote a script that **signs and notarises the macOS build**, and the step-by-step guide the team released with. Main developer on its **blockchain payment checkout**."
     ]
   },
   {

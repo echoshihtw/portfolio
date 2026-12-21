@@ -131,9 +131,9 @@ export const experiencePortfolio: Record<
   },
   "SPIN.FASHION by Lablaco": {
     story:
-      "Founding partner on the in-store desktop app, remote across time zones. The macOS build couldn't ship; I got code-signing and notarisation working when CI couldn't do it, and wrote the step-by-step guide so anyone on the team could ship. I ran the team's planning with the CTO and was the main developer on the blockchain payment checkout, payment screen to API.",
+      "Founding partner on the in-store desktop app, remote across time zones. The macOS build couldn't ship. GitHub Actions wasn't available, so I wrote a script that signs and notarises it, and a step-by-step guide so anyone on the team could release it. I ran the team's planning with the CTO and was the main developer on the blockchain payment checkout, payment screen to API.",
     mark: {
-      phrase: "got code-signing and notarisation working",
+      phrase: "wrote a script that signs and notarises it",
       kind: "highlight",
     },
     techLine: "React · Redux-Saga · Electron",
