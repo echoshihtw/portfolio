@@ -56,19 +56,24 @@
       </div>
       <p class="ways">
         {closingConfig.ways}
-        {#each others as path, i}{#if i > 0}<span
-              class="sep"
-              aria-hidden="true"
+        {#each others as path, i}
+          <!-- The dot travels with the link after it, so a wrap never
+               leaves it at the end of a line. -->
+          <span class="way">
+            {#if i > 0}<span
+                class="sep"
+                aria-hidden="true"
+              >
+                ·
+              </span>{/if}
+            <a
+              class="link-cta"
+              href={mailtoWithSubject(closingConfig.email, path.subject)}
+              on:click={() => trackEmail(`about-${path.key}`)}
             >
-              ·
-            </span>{/if}
-          <a
-            class="link-cta"
-            href={mailtoWithSubject(closingConfig.email, path.subject)}
-            on:click={() => trackEmail(`about-${path.key}`)}
-          >
-            {path.label}
-          </a>{/each}
+              {path.label}
+            </a>
+          </span>{/each}
       </p>
       <p class="start">{closingConfig.projectStart}</p>
     </div>
@@ -122,6 +127,10 @@
     flex-wrap: wrap;
     justify-content: center;
     gap: var(--space-3);
+  }
+
+  .way {
+    white-space: nowrap;
   }
 
   .sep {

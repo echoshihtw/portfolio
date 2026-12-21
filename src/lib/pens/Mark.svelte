@@ -196,7 +196,12 @@
     white-space: nowrap;
   }
 
-  /* A shape round the words needs room on every side. */
+  /* A shape round the words needs room on every side, and the line gives it
+     that room, so the ink never touches the next word. */
+  .frame-around {
+    margin-inline: 0.12em;
+  }
+
   .frame-around svg {
     top: -0.2em;
     left: -0.24em;

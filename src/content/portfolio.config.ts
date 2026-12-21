@@ -84,7 +84,7 @@ export const heroConfig: {
 export const closingConfig = {
   lead: "I like to untangle things.",
   leadMark: { phrase: "untangle", kind: "circle" },
-  body: "Give me the part nobody's scoped yet and I'll work out what it should be, build it, and keep it simple enough for the next person to change.",
+  body: "I find out what's needed, build it, and keep it simple enough for the next person to change.",
   email: EMAIL,
   resume: RESUME,
   // The kinds of work are the links below it, so the heading stays short.
