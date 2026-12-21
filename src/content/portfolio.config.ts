@@ -79,12 +79,11 @@ export const heroConfig: {
 };
 
 // The Contact section at the end, so a reader who is convinced does not
-// have to scroll back up to act. One door (Email me) and the résumé, then
-// a subject for each kind of message.
+// have to scroll back up to act. One line in her voice, one door (email
+// about a role) and the résumé, then a subject for each kind of message.
 export const closingConfig = {
   lead: "I like to untangle things.",
   leadMark: { phrase: "untangle", kind: "circle" },
-  body: "Give me the part nobody's scoped yet and I'll work out what it should be, build it, and keep it simple enough for the next person to change.",
   email: EMAIL,
   resume: RESUME,
   // The kinds of work are the links below it, so the heading stays short.
@@ -93,10 +92,6 @@ export const closingConfig = {
   // under it. Each carries its own subject, so the inbox shows which kind of
   // message it is before it is opened.
   ways: "or email",
-  // How a project with her starts, so a founder sees the first step before
-  // writing. Her choice: a small paid start, not a paid call.
-  projectStart:
-    "Projects start with a one-week paid scoping: a plan, a first working piece, and a fixed quote for the rest.",
   paths: [
     { key: "role", label: "about a role", subject: ROLE_SUBJECT },
     { key: "contract", label: "about a contract", subject: "Contract work" },
