@@ -79,8 +79,8 @@ export const heroConfig: {
 };
 
 // The Contact section at the end, so a reader who is convinced does not
-// have to scroll back up to act. One door (Email me) and the résumé, then
-// a subject for each kind of message.
+// have to scroll back up to act. One line in her voice, one door (email
+// about a role) and the résumé, then a subject for each kind of message.
 export const closingConfig = {
   lead: "I like to untangle things.",
   leadMark: { phrase: "untangle", kind: "circle" },

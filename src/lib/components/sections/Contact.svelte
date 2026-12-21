@@ -10,9 +10,9 @@
   import { trackEmail, trackResume } from "$lib/analytics";
 
   // The page's one door, at the end: email about a role, the résumé beside
-  // it, and any other kind of message as a quiet link under them.
-  // Analytics keeps the "about" places it had when this sat inside Who I
-  // am, so the numbers stay comparable.
+  // it, and any other kind of message as a quiet link under them. The
+  // analytics names start with "about" so the numbers stay comparable over
+  // time.
   const [main, ...others] = closingConfig.paths;
 </script>
 
