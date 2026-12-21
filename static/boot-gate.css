@@ -18,7 +18,7 @@
   overflow: hidden;
   background: var(--gate-canvas);
   color: var(--gate-ink);
-  transition: opacity var(--motion-medium, 350ms) var(--motion-exit, ease);
+  will-change: transform;
 }
 
 html[data-theme="dark"] #boot-gate {
@@ -27,11 +27,6 @@ html[data-theme="dark"] #boot-gate {
   --gate-muted: rgba(241, 235, 223, 0.66);
   --gate-border: rgba(241, 235, 223, 0.2);
   --gate-accent: var(--accent-shape, #7f9ef5);
-}
-
-#boot-gate.boot-gate-hide {
-  opacity: 0;
-  pointer-events: none;
 }
 
 .gate-masthead {

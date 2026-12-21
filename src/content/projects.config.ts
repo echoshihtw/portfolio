@@ -7,17 +7,15 @@ import type { Projects } from "../lib/types/types.js";
 export const projectsConfig: Projects = [
   {
     name: "Financial Runway",
-    // Live on the App Store since 2026-10-04 (id6778675088). Shown in its own
-    // Selected work section (selectedWork.config.ts), not in More projects.
-    // The product page, not the repository: it opens on what the app does and
-    // puts the App Store download first.
+    // Shown in Selected work (selectedWork.config.ts), not in More projects.
+    // Links to the product page, not the repository, so the download comes first.
     href: "https://echoshihtw.github.io/runway-site/",
     stack: ["Flutter", "Dart", "Riverpod", "Drift", "SQLCipher", "RevenueCat"],
     resume: {
       descriptor: "personal finance app, Flutter",
       role: "Founder",
       bullets: [
-        "Built it alone, for myself, to plan two years abroad on my savings. Live on the App Store, in 6 languages and 6 currencies",
+        "Built it alone, for myself, when I was planning two years abroad. Live on the App Store, in 6 languages and 6 currencies",
       ],
     },
     linkLabel: "See the app →",
@@ -43,13 +41,8 @@ export const projectsConfig: Projects = [
       "TanStack Query",
       "Tailwind",
     ],
-    // Four, as many as anyone holds in mind at once. Each leads with the
-    // decision in bold, then why it matters to the salon. Every fact is from
-    // the earlier list or the résumé: RLS isolation, the offline snapshot and
-    // retries (verified against clio-app main on 2026-09-15: reads restore
-    // from a per-user localStorage snapshot with its time; a transient save
-    // failure retries three times, a real one fails at once with a toast;
-    // nothing queues a write across a refresh), hosted records, CSV export.
+    // Four at most. Each leads with the decision in bold, then why it matters
+    // to the salon. Check each claim against the Clio code before changing it.
     highlights: [
       "**It does one job.** The apps she'd tried did everything. Clio covers the two minutes before a client sits down, and stops.",
       "**No salon can see another's clients.** The database itself keeps them apart, so a forgotten filter can't leak a record.",
@@ -59,30 +52,10 @@ export const projectsConfig: Projects = [
     resume: {
       descriptor: "salon operations platform, live since May 2025",
       role: "Founder",
+      // Each bullet fits on one line of the one-page CV.
       bullets: [
-        // Two bullets folded into one for the one-page cut, 2026-09-16. Both
-        // facts survive: multi-tenancy on RLS is the technical claim, the
-        // hand-entered records are the adoption evidence, and they belong in
-        // the same breath anyway. "React" went: it is in Skills, and the site
-        // card lists the stack in full.
         "Multi-tenant on **Postgres RLS** from day one. 603 clients and 2,694 service records, entered by hand by the owner",
-        // Swapped in for the api-layer architecture test on 2026-09-16, after
-        // checking the résumé's claims against salon-admin. The test is real
-        // and still enforced, and it stays in the highlights above; it is the
-        // most internal of the four bullets, and export is the most on-theme
-        // feature in the product. Clio exists because a hard drive died and
-        // took years of records with it, so letting the owner take her records
-        // out is the origin story answered. Shipped in #93, #94, #114.
-        //
-        // One line, not two. The longer draft named the dead hard drive here
-        // as well, and wrapped, which cost the page the line the swap was
-        // meant to be free of. The why is already on the project card above,
-        // in full; the CV states what it does and who it is for.
         "CSV export of clients, visits and hair profiles, so her records stay portable, not locked in",
-        // "Reads work offline from cache on patchy salon Wi-Fi; Traditional
-        // Chinese first" was cut in the one-page pass. The Wi-Fi fact is in
-        // the highlights above, where the salon is around it to make sense
-        // of; on the CV it was the least load-bearing of the four.
       ],
     },
     linkLabel: "cliohq.app",
@@ -101,9 +74,6 @@ export const projectsConfig: Projects = [
     fileAlt:
       "Echology: choosing a coin-selection algorithm, Branch and Bound, scored on waste, with a fallback and an excess strategy",
     stack: ["Next.js", "TypeScript", "Tailwind CSS"],
-    // The same three facts as before, in plain words: hand-picked inputs
-    // (UTXOs) held constant, adjustable scenarios and fee rates, separate
-    // waste, fee and fee-rate-deviation figures.
     highlights: [
       "**You choose the coins.** Picking the inputs by hand keeps them the same between runs, so only the algorithm changes.",
       "**You set the fees and the scenario.** The algorithms only behave differently at the extremes, so you can push them there.",
@@ -122,8 +92,6 @@ export const projectsConfig: Projects = [
     subtitle:
       "A 60th anniversary gift for the family business, from the identity to the box it ships in",
     why: "My family's mould manufacturer turned sixty in 2021. The gift had to say something about sixty years without being a plaque, and it had to be made in quantity: a commemorative metro card in a presentation box, for people who'd worked there for decades.",
-    // The decisions were sitting inside the result paragraph; split out so
-    // this study has the same three fields as the others. Same sentences.
     result:
       "Monogram to die-cut to a carton of finished boxes in under three months.",
     stack: ["Illustrator", "Hot foil stamping", "Die-cut box", "Metro card"],

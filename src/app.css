@@ -132,10 +132,10 @@
   /* Motion: one scale for the whole site, on Material 3's steps. Things
      arrive slowing down and leave speeding up, and leaving is quicker. The
      cover (static/boot-gate.*) reads these too. Nothing loops. */
-  --motion-short: 150ms; /* hovers, a press, the cover leaving */
-  --motion-base: 250ms; /* a sheet or a detail opening, words arriving */
+  --motion-short: 150ms; /* hovers, a press, the cover dropping back */
+  --motion-base: 250ms; /* a sheet or a detail opening, the cover lifting */
   --motion-medium: 350ms; /* the header stepping aside */
-  --motion-long: 450ms; /* a card turning, the cover's dot travelling */
+  --motion-long: 450ms; /* a card turning, the caret's blink, "don't" arriving */
   --motion-enter: cubic-bezier(0.05, 0.7, 0.1, 1);
   --motion-exit: cubic-bezier(0.3, 0, 0.8, 0.15);
 }

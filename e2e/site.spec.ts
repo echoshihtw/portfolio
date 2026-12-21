@@ -353,3 +353,69 @@ test.describe("Gallery", () => {
     await expect(count).toHaveText(/^6 \//);
   });
 });
+
+test.describe("Cover", () => {
+  const gate = "#boot-gate";
+
+  // Scenario 3: one wheel notch is enough, and the page starts at its top.
+  test("lifts on one wheel notch and hands back the page at its top", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto("/");
+    await page.mouse.move(640, 400);
+    await page.mouse.wheel(0, 100);
+    await expect(page.locator(gate)).toHaveCount(0);
+    expect(await page.evaluate(() => scrollY)).toBe(0);
+    expect(
+      await page.evaluate(() => document.documentElement.style.overflow)
+    ).toBe("");
+  });
+
+  // Scenario 4: a pull that stops early drops back and waits.
+  test("drops back when a pull stops short", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto("/");
+    await page.mouse.move(640, 400);
+    await page.mouse.wheel(0, 40);
+    await page.waitForTimeout(600);
+    await expect(page.locator(gate)).toHaveCount(1);
+    expect(
+      await page
+        .locator(gate)
+        .evaluate((el) => new DOMMatrix(getComputedStyle(el).transform).m42)
+    ).toBe(0);
+  });
+
+  // Scenario 8: with Reduce Motion the cover goes at once, in the same
+  // moment as the press, with no curtain or fade first.
+  test("goes at once with Reduce Motion", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("/");
+    const goneAtOnce = await page.evaluate(() => {
+      document.getElementById("boot-gate-enter")?.click();
+      return !document.getElementById("boot-gate");
+    });
+    expect(goneAtOnce).toBe(true);
+  });
+
+  // Scenario 12 and every other size: the cover fits, since a scroll means
+  // going in.
+  for (const [width, height] of [
+    [320, 568],
+    [568, 320],
+    [768, 1024],
+    [1280, 800],
+  ]) {
+    test(`fits a ${width} × ${height} screen without scrolling`, async ({
+      page,
+    }) => {
+      await page.setViewportSize({ width, height });
+      await page.goto("/");
+      const fits = await page
+        .locator(gate)
+        .evaluate((el) => el.scrollHeight <= el.clientHeight + 1);
+      expect(fits).toBe(true);
+    });
+  }
+});

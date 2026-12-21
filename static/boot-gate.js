@@ -39,18 +39,96 @@
   }
 
   let dismissed = false;
-  function dismiss() {
+
+  // The cover is a curtain: a scroll or a swipe pulls it up, and the page
+  // waits still underneath. The curtain eases toward the hand each frame, so
+  // a notched wheel glides instead of jumping. When the hand stops, it snaps:
+  // past a tenth of the screen (one wheel notch) it rises, otherwise it drops back.
+  const FOLLOW = 0.35; // share of the gap to the hand closed each frame
+  const STILL_MS = 90; // no movement for this long means the hand has stopped
+  const LIFT_AT = 0.1; // share of the screen pulled that lifts it
+  const RISE_PX = 64; // how much further it rises as it fades
+  let target = 0;
+  let pulled = 0;
+  let frame = 0;
+  let settleTimer = null;
+  const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function pull(by) {
+    if (dismissed) return;
+    if (reduced()) return by > 0 && lift();
+    target = Math.min(Math.max(target + by, 0), innerHeight);
+    if (!frame) frame = requestAnimationFrame(follow);
+    clearTimeout(settleTimer);
+    settleTimer = setTimeout(settle, STILL_MS);
+  }
+
+  function follow() {
+    frame = 0;
+    if (dismissed) return;
+    pulled += (target - pulled) * FOLLOW;
+    if (Math.abs(target - pulled) < 0.5) pulled = target;
+    gate.style.transform = `translateY(${-pulled}px)`;
+    if (pulled !== target) frame = requestAnimationFrame(follow);
+  }
+
+  function settle() {
+    if (dismissed || !target) return;
+    if (target > innerHeight * LIFT_AT) return lift();
+    cancelAnimationFrame(frame);
+    frame = 0;
+    const from = pulled;
+    pulled = target = 0;
+    gate.style.transform = "";
+    gate.animate(
+      [{ transform: `translateY(${-from}px)` }, { transform: "none" }],
+      { duration: motion("--motion-short", 150), easing: motionCurve() }
+    );
+  }
+
+  function lift() {
     if (dismissed) return;
     dismissed = true;
+    clearTimeout(settleTimer);
+    cancelAnimationFrame(frame);
     document.getElementById("app")?.removeAttribute("inert");
     scrollTo(0, 0);
-    if (!carryTheDot()) {
-      gate.classList.add("boot-gate-hide");
-      setTimeout(() => {
+    if (reduced()) {
+      gate.remove();
+      return release();
+    }
+    // It rises a little further and fades as it goes: a short move, so the
+    // eye stays free for the hero, which starts once it has gone.
+    const from = pulled;
+    const rise = Math.min(innerHeight * 0.08, RISE_PX);
+    gate
+      .animate(
+        [
+          { transform: `translateY(${-from}px)`, opacity: 1 },
+          { transform: `translateY(${-from - rise}px)`, opacity: 0 },
+        ],
+        {
+          duration: motion("--motion-base", 250),
+          easing: motionCurve(),
+          fill: "forwards",
+        }
+      )
+      .finished.then(() => {
         gate.remove();
         release();
-      }, 420);
-    }
+      });
+  }
+
+  function motion(name, fallback) {
+    const v = getComputedStyle(document.documentElement).getPropertyValue(name);
+    return parseFloat(v) || fallback;
+  }
+  function motionCurve() {
+    return (
+      getComputedStyle(document.documentElement)
+        .getPropertyValue("--motion-enter")
+        .trim() || "cubic-bezier(.05,.7,.1,1)"
+    );
   }
 
   // The page is handed back once the cover has gone, so the rest of the
@@ -62,139 +140,36 @@
     document.dispatchEvent(new Event("cover:gone"));
   }
 
-  // The blue full stop of the name is the one thing that stays: the cover
-  // leaves, the dot travels to the full stop of "learn." and the headline
-  // arrives around it as it lands. With Reduce Motion it is skipped, and the
-  // cover goes at once.
-  function carryTheDot() {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
-    const dot = gate.querySelector(".gate-accent");
-    const word = document.querySelector(".hero-headline .stop");
-    const hero = document.getElementById("home");
-    const from = fullStop(dot);
-    const to = fullStop(word);
-    if (!from || !to || !hero) return false;
-
-    const style = getComputedStyle(dot);
-    const flyer = document.createElement("span");
-    flyer.textContent = ".";
-    flyer.setAttribute("aria-hidden", "true");
-    Object.assign(flyer.style, {
-      position: "fixed",
-      left: from.left + "px",
-      top: from.top + "px",
-      height: from.height + "px",
-      lineHeight: from.height + "px",
-      font: style.font,
-      letterSpacing: style.letterSpacing,
-      color: style.color,
-      zIndex: "10000",
-      pointerEvents: "none",
-    });
-    document.body.append(flyer);
-    // Line boxes differ from glyph boxes, so set the copy exactly over the
-    // original, then hide the original: one dot on screen, never two.
-    const own = fullStop(flyer);
-    flyer.style.left = from.left + (from.left - own.left) + "px";
-    flyer.style.top = from.top + (from.top - own.top) + "px";
-    const start = fullStop(flyer);
-    const box = flyer.getBoundingClientRect();
-    flyer.style.transformOrigin = `${start.left - box.left}px ${start.top - box.top}px`;
-    dot.style.visibility = "hidden";
-
-    // The site's motion scale, from app.css, with the cover's own fallbacks.
-    const root = getComputedStyle(document.documentElement);
-    const ms = (name, fallback) =>
-      parseFloat(root.getPropertyValue(name)) || fallback;
-    const short = ms("--motion-short", 150);
-    const long = ms("--motion-long", 450);
-    const base = ms("--motion-base", 250);
-    const enter =
-      root.getPropertyValue("--motion-enter").trim() ||
-      "cubic-bezier(.05,.7,.1,1)";
-    const exit =
-      root.getPropertyValue("--motion-exit").trim() ||
-      "cubic-bezier(.3,0,.8,.15)";
-
-    const scale = to.height / start.height;
-    const leave = {
-      duration: short,
-      easing: exit,
-      fill: "forwards",
-    };
-    const arrive = {
-      duration: long,
-      delay: short,
-      easing: enter,
-      fill: "forwards",
-    };
-    hero.style.opacity = "0";
-    gate.animate([{ opacity: 1 }, { opacity: 0 }], leave);
-    flyer
-      .animate(
-        [
-          { transform: "none" },
-          {
-            transform: `translate(${to.left - start.left}px, ${to.top - start.top}px) scale(${scale})`,
-            color: getComputedStyle(word).color,
-          },
-        ],
-        arrive
-      )
-      .finished.then(() => {
-        hero
-          .animate([{ opacity: 0 }, { opacity: 1 }], {
-            duration: base,
-            easing: enter,
-            fill: "forwards",
-          })
-          .finished.then(() => {
-            hero.style.opacity = "";
-            flyer.remove();
-            release();
-          });
-        gate.remove();
-      });
-    return true;
-  }
-
-  // Where the "." of an element is drawn on screen.
-  function fullStop(el) {
-    if (!el) return null;
-    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-    let node,
-      last = null;
-    while ((node = walker.nextNode()))
-      if (node.textContent.includes(".")) last = node;
-    if (!last) return null;
-    const i = last.textContent.lastIndexOf(".");
-    const range = document.createRange();
-    range.setStart(last, i);
-    range.setEnd(last, i + 1);
-    const r = range.getBoundingClientRect();
-    return r.width ? r : null;
-  }
-  enterBtn.addEventListener("click", dismiss);
-  // Scrolling, swiping up or a key that moves down the page also enters, so
-  // the most natural move never meets a wall.
-  gate.addEventListener("wheel", (e) => e.deltaY > 0 && dismiss(), {
-    passive: true,
-  });
+  enterBtn.addEventListener("click", lift);
+  // A scroll or a swipe pulls the curtain, and a key that moves down the page
+  // lifts it, so the most natural move never meets a wall.
+  // Firefox can count a wheel notch in lines or pages, not pixels.
+  const wheelPx = (e) => e.deltaY * [1, 40, innerHeight][e.deltaMode];
+  gate.addEventListener("wheel", (e) => pull(wheelPx(e)), { passive: true });
   let touchY = null;
   gate.addEventListener("touchstart", (e) => (touchY = e.touches[0].clientY), {
     passive: true,
   });
   gate.addEventListener(
     "touchmove",
-    (e) => touchY !== null && touchY - e.touches[0].clientY > 24 && dismiss(),
+    (e) => {
+      if (touchY === null) return;
+      const y = e.touches[0].clientY;
+      pull(touchY - y);
+      touchY = y;
+    },
     { passive: true }
   );
+  gate.addEventListener("touchcancel", settle, { passive: true });
+  gate.addEventListener("touchend", settle, {
+    passive: true,
+  });
   addEventListener("keydown", (e) => {
     if (
       ["ArrowDown", "PageDown", "End", " "].includes(e.key) &&
       !(e.target instanceof HTMLInputElement)
     )
-      dismiss();
+      lift();
   });
   // The page behind is out of reach until the visitor enters, as a modal
   // dialog's would be. It is parsed after this script, so wait for it.
